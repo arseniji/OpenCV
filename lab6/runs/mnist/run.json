@@ -1,0 +1,18 @@
+{
+  "architecture": "cnn",
+  "source_protocol": "mnist-smoke-v1",
+  "source_manifest_sha256": "e84c67c9eab27bbefd35f8ec51675b20b30b21302e4ea6f98596c5514817e961",
+  "init_sha256": null,
+  "selection": "maximum validation digit accuracy; ties: earlier epoch",
+  "seed": 20261113,
+  "threads": 2,
+  "torch": "2.7.1+cpu",
+  "batch": 128,
+  "learning_rate": 0.001,
+  "train_digits": 9000,
+  "val_digits": 1000,
+  "parameters": 136874,
+  "best_epoch": 3,
+  "best_validation_digit_accuracy": 0.931,
+  "weights_sha256": "19481f165daea13eabaca5a4c86ebf74dd50e9dc1b35b93410325d227d9ffa52"
+}

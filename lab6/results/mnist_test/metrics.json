@@ -1,0 +1,158 @@
+{
+  "digit_accuracy": 0.9365,
+  "digit_correct": 1873,
+  "digit_count": 2000,
+  "number_accuracy_all": 0.9365,
+  "number_correct_all": 1873,
+  "number_count_all": 2000,
+  "number_accuracy_multi": null,
+  "number_correct_multi": 0,
+  "number_count_multi": 0,
+  "by_length": {
+    "1": {
+      "correct": 1873,
+      "count": 2000,
+      "accuracy": 0.9365
+    }
+  },
+  "class_counts": {
+    "0": 206,
+    "1": 226,
+    "2": 183,
+    "3": 199,
+    "4": 196,
+    "5": 176,
+    "6": 189,
+    "7": 216,
+    "8": 199,
+    "9": 210
+  },
+  "confusion": [
+    [
+      204,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      225,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      170,
+      4,
+      0,
+      0,
+      3,
+      3,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      192,
+      0,
+      2,
+      0,
+      2,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      189,
+      0,
+      3,
+      0,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      0,
+      169,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      2,
+      0,
+      0,
+      0,
+      2,
+      184,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      5,
+      4,
+      0,
+      2,
+      0,
+      195,
+      0,
+      9
+    ],
+    [
+      2,
+      4,
+      1,
+      19,
+      3,
+      7,
+      7,
+      3,
+      148,
+      5
+    ],
+    [
+      0,
+      1,
+      1,
+      6,
+      2,
+      2,
+      0,
+      1,
+      0,
+      197
+    ]
+  ],
+  "model_source": "mnist-smoke-v1",
+  "source_manifest_sha256": "e84c67c9eab27bbefd35f8ec51675b20b30b21302e4ea6f98596c5514817e961",
+  "target_manifest_sha256": "e84c67c9eab27bbefd35f8ec51675b20b30b21302e4ea6f98596c5514817e961",
+  "part": "test",
+  "weights_sha256": "19481f165daea13eabaca5a4c86ebf74dd50e9dc1b35b93410325d227d9ffa52",
+  "best_epoch": 3
+}

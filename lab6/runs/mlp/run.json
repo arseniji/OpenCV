@@ -1,0 +1,18 @@
+{
+  "architecture": "mlp",
+  "source_protocol": "svhn-format1-teaching-v1",
+  "source_manifest_sha256": "952957b8bd801432ca388f192154a8a4adf2c1bbfd3b970f728295bcce8ad9b2",
+  "init_sha256": null,
+  "selection": "maximum validation digit accuracy; ties: earlier epoch",
+  "seed": 20261113,
+  "threads": 2,
+  "torch": "2.7.1+cpu",
+  "batch": 128,
+  "learning_rate": 0.001,
+  "train_digits": 8793,
+  "val_digits": 1775,
+  "parameters": 394634,
+  "best_epoch": 12,
+  "best_validation_digit_accuracy": 0.20507042253521127,
+  "weights_sha256": "9fa38062d0cf364f2737ab44038a8a8426995c78e58b613d426c344d3938a0f1"
+}

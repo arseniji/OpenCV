@@ -1,0 +1,18 @@
+{
+  "architecture": "cnn",
+  "source_protocol": "svhn-format1-teaching-v1",
+  "source_manifest_sha256": "952957b8bd801432ca388f192154a8a4adf2c1bbfd3b970f728295bcce8ad9b2",
+  "init_sha256": null,
+  "selection": "maximum validation digit accuracy; ties: earlier epoch",
+  "seed": 20261113,
+  "threads": 2,
+  "torch": "2.7.1+cpu",
+  "batch": 128,
+  "learning_rate": 0.001,
+  "train_digits": 8793,
+  "val_digits": 1775,
+  "parameters": 136874,
+  "best_epoch": 12,
+  "best_validation_digit_accuracy": 0.7774647887323943,
+  "weights_sha256": "cff0e305a7df21ead3e8623a4f7b9ac4133df523527c24f9826c59e5cae513ba"
+}

@@ -1,0 +1,15 @@
+{
+  "purpose": "smoke test only, not SVHN model and not full Keras example",
+  "source": "https://keras.io/examples/vision/mnist_convnet/",
+  "archive_sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1",
+  "seed": 20261113,
+  "keras": "3.12.0",
+  "backend": "torch",
+  "torch": "2.7.1+cpu",
+  "parameters": 34826,
+  "epochs": 1,
+  "train_count": 4000,
+  "test_count": 1000,
+  "test_accuracy": 0.7860000133514404,
+  "test_loss": 0.7616491913795471
+}

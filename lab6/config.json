@@ -1,0 +1,24 @@
+{
+  "protocol": "svhn-format1-teaching-v1",
+  "seed": 20261113,
+  "side": 32,
+  "margin": 0.15,
+  "svhn": {
+    "train": 4000,
+    "val": 800,
+    "test": 1000,
+    "block": 32,
+    "guard": 1,
+    "hash_distance": 3,
+    "train_sha256": "4b17bb33b6cd8f963493168f80143da956f28ec406cc12f8e5745a9f91a51898",
+    "test_sha256": "57ac9ceb530e4aa85b55d991be8fc49c695b3d71c6f6a88afea86549efde7fb5"
+  },
+  "mnist": {
+    "train": 9000,
+    "val": 1000,
+    "test": 2000,
+    "sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1"
+  },
+  "ufpr": {"train": 800, "val": 400, "test": 800},
+  "training": {"batch": 128, "learning_rate": 0.001, "epochs_svhn": 12, "epochs_mnist": 3}
+}

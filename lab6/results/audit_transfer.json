@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "manifest_sha256": "e84c67c9eab27bbefd35f8ec51675b20b30b21302e4ea6f98596c5514817e961",
+  "comparison_manifest_sha256": "952957b8bd801432ca388f192154a8a4adf2c1bbfd3b970f728295bcce8ad9b2",
+  "hash_distance": 3,
+  "counts": {
+    "train": {
+      "photos": 9000,
+      "digits": 9000,
+      "groups": 9000,
+      "lengths": {
+        "1": 9000
+      }
+    },
+    "val": {
+      "photos": 1000,
+      "digits": 1000,
+      "groups": 1000,
+      "lengths": {
+        "1": 1000
+      }
+    },
+    "test": {
+      "photos": 2000,
+      "digits": 2000,
+      "groups": 2000,
+      "lengths": {
+        "1": 2000
+      }
+    }
+  },
+  "checks": {
+    "train:val": {
+      "counts": {
+        "ids": 0,
+        "groups": 0,
+        "source": 0,
+        "tiles": 0,
+        "near": 0,
+        "adjacent_ids": 0
+      },
+      "near_examples": []
+    },
+    "train:test": {
+      "counts": {
+        "ids": 0,
+        "groups": 0,
+        "source": 0,
+        "tiles": 0,
+        "near": 0,
+        "adjacent_ids": 0
+      },
+      "near_examples": []
+    },
+    "val:test": {
+      "counts": {
+        "ids": 0,
+        "groups": 0,
+        "source": 0,
+        "tiles": 0,
+        "near": 0,
+        "adjacent_ids": 0
+      },
+      "near_examples": []
+    },
+    "train:external_test": {
+      "counts": {
+        "ids": 0,
+        "groups": 0,
+        "source": 0,
+        "tiles": 0,
+        "near": 0,
+        "adjacent_ids": 0
+      },
+      "near_examples": []
+    },
+    "val:external_test": {
+      "counts": {
+        "ids": 0,
+        "groups": 0,
+        "source": 0,
+        "tiles": 0,
+        "near": 0,
+        "adjacent_ids": 0
+      },
+      "near_examples": []
+    }
+  },
+  "scope": "Группы и хэши выявляют известные пересечения и часть похожих изображений; они не доказывают уникальность физического адреса или счётчика."
+}

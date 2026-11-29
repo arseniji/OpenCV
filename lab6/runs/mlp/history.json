@@ -1,0 +1,86 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 2.2682655064248665,
+    "train_digit_accuracy": 0.1738883202547481,
+    "val_loss": 2.2457849979400635,
+    "val_digit_accuracy": 0.19943661971830987
+  },
+  {
+    "epoch": 2,
+    "train_loss": 2.243801491612747,
+    "train_digit_accuracy": 0.1882179006027522,
+    "val_loss": 2.242006778717041,
+    "val_digit_accuracy": 0.19943661971830987
+  },
+  {
+    "epoch": 3,
+    "train_loss": 2.237180184981772,
+    "train_digit_accuracy": 0.1902649835096099,
+    "val_loss": 2.2399842739105225,
+    "val_digit_accuracy": 0.19943661971830987
+  },
+  {
+    "epoch": 4,
+    "train_loss": 2.2356625245616093,
+    "train_digit_accuracy": 0.19037871033776868,
+    "val_loss": 2.2323031425476074,
+    "val_digit_accuracy": 0.19943661971830987
+  },
+  {
+    "epoch": 5,
+    "train_loss": 2.233112786202033,
+    "train_digit_accuracy": 0.1902649835096099,
+    "val_loss": 2.2351436614990234,
+    "val_digit_accuracy": 0.19943661971830987
+  },
+  {
+    "epoch": 6,
+    "train_loss": 2.226251143231322,
+    "train_digit_accuracy": 0.19015125668145116,
+    "val_loss": 2.223144054412842,
+    "val_digit_accuracy": 0.19943661971830987
+  },
+  {
+    "epoch": 7,
+    "train_loss": 2.2184117745176377,
+    "train_digit_accuracy": 0.1902649835096099,
+    "val_loss": 2.2135422229766846,
+    "val_digit_accuracy": 0.19887323943661972
+  },
+  {
+    "epoch": 8,
+    "train_loss": 2.205260306105304,
+    "train_digit_accuracy": 0.18992380302513362,
+    "val_loss": 2.195725679397583,
+    "val_digit_accuracy": 0.19943661971830987
+  },
+  {
+    "epoch": 9,
+    "train_loss": 2.1888347460821493,
+    "train_digit_accuracy": 0.19083361765040374,
+    "val_loss": 2.1884026527404785,
+    "val_digit_accuracy": 0.19943661971830987
+  },
+  {
+    "epoch": 10,
+    "train_loss": 2.175624495925695,
+    "train_digit_accuracy": 0.19049243716592745,
+    "val_loss": 2.165745258331299,
+    "val_digit_accuracy": 0.2
+  },
+  {
+    "epoch": 11,
+    "train_loss": 2.16134771999206,
+    "train_digit_accuracy": 0.19117479813488003,
+    "val_loss": 2.1602559089660645,
+    "val_digit_accuracy": 0.2028169014084507
+  },
+  {
+    "epoch": 12,
+    "train_loss": 2.14824013879217,
+    "train_digit_accuracy": 0.19083361765040374,
+    "val_loss": 2.1419196128845215,
+    "val_digit_accuracy": 0.20507042253521127
+  }
+]

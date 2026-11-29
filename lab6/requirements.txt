@@ -1,0 +1,8 @@
+# Python 3.11–3.12. See README for a CPU-only installation of PyTorch.
+numpy>=1.26,<3
+pillow>=10.3,<13
+scipy>=1.11,<2
+h5py>=3.10,<4
+matplotlib>=3.8,<4
+torch>=2.5,<3
+ipykernel>=6.29,<8

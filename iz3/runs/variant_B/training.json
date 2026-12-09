@@ -1,0 +1,78 @@
+{
+  "augmentation": false,
+  "best_epoch": 4,
+  "checkpoint_rule": "maximum clean val macro-F1 then balanced accuracy, earlier epoch on ties",
+  "device": "cpu",
+  "elapsed_seconds": 151.9808075999972,
+  "history": [
+    {
+      "accuracy": 0.825925925925926,
+      "balanced_accuracy": 0.7572069360441455,
+      "epoch": 1,
+      "macro_f1": 0.7740648295488728,
+      "seconds": 26.758057600003667,
+      "train_loss": 1.409089257436383
+    },
+    {
+      "accuracy": 0.8932311621966794,
+      "balanced_accuracy": 0.8684957312282893,
+      "epoch": 2,
+      "macro_f1": 0.870711323124602,
+      "seconds": 24.149816299999657,
+      "train_loss": 0.26422260707978246
+    },
+    {
+      "accuracy": 0.9189016602809706,
+      "balanced_accuracy": 0.8955600278274698,
+      "epoch": 3,
+      "macro_f1": 0.8940766149616712,
+      "seconds": 24.030515300000843,
+      "train_loss": 0.11724510539939002
+    },
+    {
+      "accuracy": 0.9330779054916986,
+      "balanced_accuracy": 0.9168116250674391,
+      "epoch": 4,
+      "macro_f1": 0.9222817513199488,
+      "seconds": 24.37250459999632,
+      "train_loss": 0.07113342562592875
+    },
+    {
+      "accuracy": 0.9303959131545338,
+      "balanced_accuracy": 0.9029966114849836,
+      "epoch": 5,
+      "macro_f1": 0.9134036550194229,
+      "seconds": 24.058940499999153,
+      "train_loss": 0.04410619972007344
+    }
+  ],
+  "manifest_sha256": {
+    "train": "3032edfc0f3977c806842948869be6988d189ec163cb21371242041a872a40b4",
+    "val": "ec3147911c1da0067b0d1e142b3bc5184b24a5cae4eea890c0b83ea846fae56a"
+  },
+  "model": "compact_sign_cnn",
+  "model_sha256": "44ecb7d314b8b88a9bc7e80ee7ff12d04a88c4640cd9f31f04c5f9ab1fd81b04",
+  "normalization": {
+    "mean": [
+      0.34139055013656616,
+      0.31361088156700134,
+      0.3231527805328369
+    ],
+    "statistics": "train",
+    "std": [
+      0.27687403559684753,
+      0.2657688856124878,
+      0.27235206961631775
+    ]
+  },
+  "parameters": 133599,
+  "threads": 2,
+  "torch_version": "2.7.1+cpu",
+  "training_config": {
+    "batch_size": 128,
+    "epochs": 5,
+    "learning_rate": 0.001,
+    "seed": 32167
+  },
+  "variant": "B"
+}

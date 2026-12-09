@@ -1,0 +1,17 @@
+{
+  "protocol": "railsem19-classroom-source-groups-v1",
+  "seed": 20261127,
+  "n_classes": 19,
+  "ignore_index": 255,
+  "image_height": 192,
+  "image_width": 320,
+  "groups_per_split": {"train": 12, "val": 4, "test": 4},
+  "max_images_per_group": 8,
+  "epochs": 8,
+  "batch_size": 4,
+  "learning_rate": 0.001,
+  "metal_rail_ids": [17, 18],
+  "track_area_ids": [3, 12],
+  "near_duplicate_phash_distance": 4,
+  "labels": ["road", "sidewalk", "construction", "tram-track", "fence", "pole", "traffic-light", "traffic-sign", "vegetation", "terrain", "sky", "human", "rail-track", "car", "truck", "trackbed", "on-rails", "rail-raised", "rail-embedded"]
+}

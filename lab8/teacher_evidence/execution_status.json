@@ -1,0 +1,19 @@
+{
+  "paligemma_mix_execution": "not_run",
+  "reason": "Official model gated; user self-authorization required in Colab. No PaliGemma predictions or comparative scores supplied.",
+  "official_checkpoint": "google/paligemma2-3b-mix-224",
+  "official_public_mix_demo": {
+    "space": "google/paligemma2-10b-mix",
+    "status": "RUNTIME_ERROR; HTTP503 config"
+  },
+  "alternate_public_vqav2_demo": {
+    "space": "merve/paligemma2-vqav2",
+    "status": "public API returned SSE error null; no generated output",
+    "warning": "Different VQAv2 adapter, not the MIX checkpoint"
+  },
+  "ocr_environment": {
+    "tesseract": "tesseract 5.5.0",
+    "opencv": "5.1.0"
+  },
+  "ocr_executed": true
+}

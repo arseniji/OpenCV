@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-11-29T08:19:19.676486+00:00",
+  "dev_manifests_sha256": {
+    "train": "3032edfc0f3977c806842948869be6988d189ec163cb21371242041a872a40b4",
+    "val": "ec3147911c1da0067b0d1e142b3bc5184b24a5cae4eea890c0b83ea846fae56a"
+  },
+  "files_sha256": {
+    "model.pt": "4c726e84d3c471ac4fcde721ba3146c934869632922ae433b03983870b6a1f1b",
+    "notes.json": "0f076563a9877c63e7abd7d0932977966d2da3c7f8516b38534992a2a064e63e",
+    "protocol/audit.py": "2e601ad0a0055f1d51c8ae72317d1eb85a7f527295b44f7ae45c6c15a1a1e096",
+    "protocol/class_names.csv": "d492eeadeed2294cf8693165edc907ea8a966a4c856c9ba7f550cfd956354997",
+    "protocol/config.json": "01b05a57ff5a0f3756cc38a5b5d7c75652db846d613cf55ee376549fd23ba69f",
+    "protocol/data.py": "063ad3646528464c570f811ec699cc604d801b555ed0ab08a159a9eb967c84b1",
+    "protocol/evaluate.py": "d9a312ec71d751dd60e4f262c40af1a04bb8f306536c43d477cb12008b69eff9",
+    "protocol/freeze.py": "cf87ec5f20ba0aa2e734d2e800a8c0aa3f3fa29ee79d5539d0cbeb100cc02cf5",
+    "protocol/metrics.py": "1a413ec91960689349c322fbd90e0194512c3337983c3b3b4abd47134d594936",
+    "protocol/prepare_data.py": "f3fe2e2275e5481413f0e0d6a280d6686ed71b29dae5c64e814da0efb1b5609d",
+    "protocol/protocol.py": "8e8fef63801ae3833e6607b842255f1fcb9bd838e83f3f3130aa67c710f379aa",
+    "protocol/requirements.txt": "217720008fcdaddfbd2679e044926bd21bfa5303e914c4c9a418171e747e463b",
+    "protocol/train_baseline.py": "9eafe1a8c244086feda678f27a155588def1e8f759356d6f5632621a4c5ee908",
+    "source/summarize_ablation.py": "8e969347a4d3411ada430fc65f41bc2d78e845af218681534965a4592d746580",
+    "source/train_ablation.py": "2d822571bcfc9555ce8fe45b9e831d7b170a3ffe5cb5c13a4862cf0699dbdd6b"
+  },
+  "format": 1
+}

@@ -1,0 +1,93 @@
+﻿image_id,mode,output,correct,review_complete,response_type,notes
+0a8200fed8113631,caption,No readable text was detected.,,,,
+0a8200fed8113631,vqa,,,,,
+0a8200fed8113631,ocr,,,,,
+0e935dc8bdd3a7ff,caption,Visible text: PReNER’S; PAN 6 gimme; vay; MM,,,,
+0e935dc8bdd3a7ff,vqa,PReNER’S,,,,
+0e935dc8bdd3a7ff,ocr,"PReNER’S
+PAN 6 gimme
+vay
+MM",,,,
+18d06cdc3aef9386,caption,Visible text: Ae; a; 2; ee; st: 27m,,,,
+18d06cdc3aef9386,vqa,Fre PRR,,,,
+18d06cdc3aef9386,ocr,"Ae
+a
+2
+ee
+st: 27m
+‘8/12 6:31am -
+sy.
+Y
+ae
+a - 7:05am
+ee
+mom @
+Six
+Sh 30m oo Our
+an
+| SOx
+re
+———&@U<— i °°
+en;
+WB. inger Mion
+orn
+Sos,
+10:30¢
+lids Ox
+nn
+ee
+nn
+a
+ee
+Fre PRR
+. 5
+22>
+a
+7",,,,
+3c9b8f96d24dbdf5,caption,Visible text: REDHOOK; ORIGINAL ALE; fe\a\; SS,,,,
+3c9b8f96d24dbdf5,vqa,REDHOOK,,,,
+3c9b8f96d24dbdf5,ocr,"REDHOOK
+ORIGINAL ALE
+fe\a\
+SS",,,,
+4ac8c61529ae4e44,caption,Visible text: B-,,,,
+4ac8c61529ae4e44,vqa,,,,,
+4ac8c61529ae4e44,ocr,B-,,,,
+4eb8430da76cd5ea,caption,Visible text: FOREIGN; TRA; S; ESTO; 759,,,,
+4eb8430da76cd5ea,vqa,GUINNESS,,,,
+4eb8430da76cd5ea,ocr,"FOREIGN
+TRA
+S
+ESTO
+759
+GUINNESS
+FOREIGN
+~~ eee
+GATE!",,,,
+5ce61cf553ba6c5c,caption,No readable text was detected.,,,,
+5ce61cf553ba6c5c,vqa,,,,,
+5ce61cf553ba6c5c,ocr,,,,,
+8b885fdb609fda16,caption,Visible text: WSs.; 3,,,,
+8b885fdb609fda16,vqa,WSs.,,,,
+8b885fdb609fda16,ocr,"WSs.
+3",,,,
+901b349a190211a6,caption,Visible text: 'GenelESBraswell; eee hn |; qeacees,,,,
+901b349a190211a6,vqa,'GenelESBraswell,,,,
+901b349a190211a6,ocr,"'GenelESBraswell
+eee hn |
+qeacees",,,,
+b3d36514d305b380,caption,Visible text: 365),,,,
+b3d36514d305b380,vqa,365),,,,
+b3d36514d305b380,ocr,365),,,,
+b45fef2565bc76e4,caption,Visible text: £strella; Estretia Galicia =; estreliagaticis © *,,,,
+b45fef2565bc76e4,vqa,Estretia Galicia =,,,,
+b45fef2565bc76e4,ocr,"£strella
+Estretia Galicia =
+estreliagaticis © *",,,,
+c28021306256c5ee,caption,Visible text: vaND; EST.; 2004; CENTURY; METRIC,,,,
+c28021306256c5ee,vqa,CENTURY,,,,
+c28021306256c5ee,ocr,"vaND
+EST.
+2004
+CENTURY
+METRIC",,,,

@@ -1,0 +1,78 @@
+{
+  "augmentation": false,
+  "best_epoch": 5,
+  "checkpoint_rule": "maximum clean val macro-F1 then balanced accuracy, earlier epoch on ties",
+  "device": "cpu",
+  "elapsed_seconds": 198.12039730000106,
+  "history": [
+    {
+      "accuracy": 0.8153256704980842,
+      "balanced_accuracy": 0.7418864942120756,
+      "epoch": 1,
+      "macro_f1": 0.7574679686336835,
+      "seconds": 40.99280060000456,
+      "train_loss": 1.3966319811114467
+    },
+    {
+      "accuracy": 0.9052362707535121,
+      "balanced_accuracy": 0.8752845926683137,
+      "epoch": 2,
+      "macro_f1": 0.8750657430880117,
+      "seconds": 36.772823499995866,
+      "train_loss": 0.24604798342463746
+    },
+    {
+      "accuracy": 0.9351213282247764,
+      "balanced_accuracy": 0.9052236845841498,
+      "epoch": 3,
+      "macro_f1": 0.9098213368268083,
+      "seconds": 27.56432340000174,
+      "train_loss": 0.11166219468644702
+    },
+    {
+      "accuracy": 0.9160919540229885,
+      "balanced_accuracy": 0.8993031774427123,
+      "epoch": 4,
+      "macro_f1": 0.9049581972223568,
+      "seconds": 27.62780040000507,
+      "train_loss": 0.06842276736698925
+    },
+    {
+      "accuracy": 0.9444444444444444,
+      "balanced_accuracy": 0.9235958722586629,
+      "epoch": 5,
+      "macro_f1": 0.9294069132915592,
+      "seconds": 26.19679989999713,
+      "train_loss": 0.043323196513041944
+    }
+  ],
+  "manifest_sha256": {
+    "train": "3032edfc0f3977c806842948869be6988d189ec163cb21371242041a872a40b4",
+    "val": "ec3147911c1da0067b0d1e142b3bc5184b24a5cae4eea890c0b83ea846fae56a"
+  },
+  "model": "compact_sign_cnn",
+  "model_sha256": "1e21cd7ea3ad36c9fed3e735960a1d97d8644200e6fcf5db925a511f4699da03",
+  "normalization": {
+    "mean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "statistics": "identity",
+    "std": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "parameters": 133599,
+  "threads": 2,
+  "torch_version": "2.7.1+cpu",
+  "training_config": {
+    "batch_size": 128,
+    "epochs": 5,
+    "learning_rate": 0.001,
+    "seed": 32167
+  },
+  "variant": "A"
+}

@@ -1,0 +1,13 @@
+﻿image_id,split,target_role,ocr_truth,ocr_prediction,ocr_edits,ocr_chars,ocr_exact,vqa_truth,vqa_prediction,vqa_exact,word_iou,word_success_05,word_outputs,object_iou,object_success_05,object_outputs,detected_target,detected_target_prediction,detected_target_edits,detected_target_chars,detected_target_exact
+0a8200fed8113631,test,scene_text,DETOUR,DETOUR,0,6,1,DETOUR,,0,0.0,0,0,,,0,1,,6,6,0
+0e935dc8bdd3a7ff,test,incidental_text,STAN,pay,3,4,0,STAN,PReNER’S,0,0.0,0,0,,,0,1,,4,4,0
+18d06cdc3aef9386,test,scene_text,Sleeping,SD,7,8,0,Sleeping,Fre PRR,0,0.0,0,0,,,0,1,ee,6,8,0
+3c9b8f96d24dbdf5,test,scene_text,REDHOOK,REDHOOK,0,7,1,REDHOOK,REDHOOK,1,0.8959742481640373,1,1,,,0,1,redhook,0,7,1
+4ac8c61529ae4e44,test,scene_text,BOLITA,4,6,6,0,BOLITA,,0,0.0,0,0,,,0,0,,6,6,0
+4eb8430da76cd5ea,test,scene_text,GUINNESS,GUINNES(,1,8,0,GUINNESS,GUINNESS,1,0.9430050959850624,1,1,,,0,1,guinness,0,8,1
+5ce61cf553ba6c5c,test,incidental_text,fiction,,7,7,0,fiction,,0,0.0,0,0,,,0,1,,7,7,0
+8b885fdb609fda16,test,incidental_text,PHYSICAL,4,8,8,0,PHYSICAL,WSs.,0,0.0,0,0,,,0,0,,8,8,0
+901b349a190211a6,test,scene_text,REMEMBRANCE,,11,11,0,REMEMBRANCE,'GenelESBraswell,0,0.0,0,0,,,0,0,,11,11,0
+b3d36514d305b380,test,scene_text,ETHER,,5,5,0,ETHER,365),0,0.0,0,0,,,0,1,,5,5,0
+b45fef2565bc76e4,test,scene_text,EXAGERA,,7,7,0,EXAGERA,Estretia Galicia =,0,0.0,0,0,,,0,1,,7,7,0
+c28021306256c5ee,test,scene_text,AGONY,,5,5,0,AGONY,CENTURY,0,0.0,0,0,,,0,1,,5,5,0

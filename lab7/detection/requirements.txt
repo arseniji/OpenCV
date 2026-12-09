@@ -1,0 +1,9 @@
+ultralytics==8.3.231
+torch>=2.5,<3
+torchvision>=0.20,<0.30
+numpy>=1.26,<3
+pillow>=10,<13
+scipy>=1.13,<2
+matplotlib>=3.8,<4
+PyYAML>=6,<7
+requests>=2.31,<3

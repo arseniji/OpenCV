@@ -1,0 +1,887 @@
+{
+  "protocol": "textocr-textcaps-classroom-v1.1",
+  "seed": 20261127,
+  "official_source_split": "val",
+  "dev_count": 8,
+  "test_count": 12,
+  "selection": "shared image_id; at least one 4..20-character Latin word h>=28,w>=50,area>=0.003; largest eligibleword asOCRtarget; first20 SHA256(20261127:image_id),first8dev,next12test",
+  "tasks": [
+    {
+      "image_id": "21b828ce3b2974bc",
+      "split": "dev",
+      "question": "What word follows PRIDE OF on the ship?",
+      "answers": [
+        "ALOHA"
+      ],
+      "ocr_text": "ALOHA",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        455.94,
+        132.89,
+        694.22,
+        225.68
+      ],
+      "word_query": "word ALOHA",
+      "object_query": "ship",
+      "object_bbox_xyxy": [
+        0,
+        0,
+        1024,
+        768
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "A cruise ship that is called Pride of Aloha",
+        "The pride of Aloha appears above painted flowers.",
+        "a close up of a boat with name Pride of Aloha on it",
+        "A white ship with a floral design is named the Pride of Aloha.",
+        "The Pride of Aloha has flowers painted on the hull."
+      ],
+      "annotation_note": "",
+      "word_bboxes_xyxy": [
+        [
+          455.94,
+          132.89,
+          694.22,
+          225.68
+        ]
+      ],
+      "target_role": "scene_text"
+    },
+    {
+      "image_id": "9a3382d727c7add1",
+      "split": "dev",
+      "question": "What word is written on the upper-right edge of the purple donation meter?",
+      "answers": [
+        "STATION"
+      ],
+      "ocr_text": "STATION",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        271.16,
+        397.86,
+        329.33000000000004,
+        461.74
+      ],
+      "word_query": "word STATION",
+      "object_query": "purple donation meter body",
+      "object_bbox_xyxy": [
+        125,
+        380,
+        349,
+        812
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "A purple parking meter on the side of a brick paved street says Iowa City Donation Station.",
+        "A device that looks like a parking meter is labeled Iowa City Donation station.",
+        "An Iowa City Donation Station stands next to a quiet street in the rain.",
+        "purple meter with iowa city donation station on it next to a brick walkway and buildings with people walking by",
+        "Blue parking meter on a street that says \"Iowa City Donation Statoin\"."
+      ],
+      "annotation_note": " Independent pre-inference review: A donation station shaped like a parking meter; tighten body box and exclude plants and stand.",
+      "word_bboxes_xyxy": [
+        [
+          271.16,
+          397.86,
+          329.33000000000004,
+          461.74
+        ]
+      ],
+      "target_role": "scene_text"
+    },
+    {
+      "image_id": "9a56e4d24d9be240",
+      "split": "dev",
+      "question": "What first name appears above HAITINK on the album cover?",
+      "answers": [
+        "BERNARD"
+      ],
+      "ocr_text": "BERNARD",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        166.14,
+        474.17,
+        791.47,
+        589.5600000000001
+      ],
+      "word_query": "word BERNARD",
+      "object_query": "album cover",
+      "object_bbox_xyxy": [
+        122.88,
+        15.36,
+        860.16,
+        706.56
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "A compact disc cover of Brahms Klavierkonzert nr. 1",
+        "Album cover with two men on it and the name \"Brahms\" on top.",
+        "Green cover that says \"Claudio Arrau\" in yellow.",
+        "A vinyl record on a wooden table says Brahms Klavierkonzert Nr. 1.",
+        "A vinyl cover by the ban Brahms on a table"
+      ],
+      "annotation_note": " Independent pre-inference review: Visible object is an album/record cover, not a poster.",
+      "word_bboxes_xyxy": [
+        [
+          166.14,
+          474.17,
+          791.47,
+          589.5600000000001
+        ]
+      ],
+      "target_role": "scene_text"
+    },
+    {
+      "image_id": "016b57639f13e1dc",
+      "split": "dev",
+      "question": "What large word is written across the bottle label?",
+      "answers": [
+        "ESPRESSO"
+      ],
+      "ocr_text": "ESPRESSO",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        250.1,
+        493.97,
+        526.9,
+        597.29
+      ],
+      "word_query": "word ESPRESSO",
+      "object_query": "bottle",
+      "object_bbox_xyxy": [
+        122.88,
+        0,
+        622.08,
+        1013.76
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "A bottle contains a unique beverage which combines coffee and beer.",
+        "The drink is from the company Dark Star Brewery",
+        "Bottle of superior coffee beer sits on a marble table alone.",
+        "A bottle of Espresso flavored beer from the Dark Star Brewery.",
+        "the word espresson can be found on the bottle"
+      ],
+      "annotation_note": "",
+      "word_bboxes_xyxy": [
+        [
+          250.1,
+          493.97,
+          526.9,
+          597.29
+        ]
+      ],
+      "target_role": "scene_text"
+    },
+    {
+      "image_id": "1377b5ee4ddd40ee",
+      "split": "dev",
+      "question": "What word begins the cruise company name on the large monitor?",
+      "answers": [
+        "VIKING"
+      ],
+      "ocr_text": "VIKING",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        122.51,
+        38.02,
+        353.13,
+        148.57
+      ],
+      "word_query": "word VIKING",
+      "object_query": "laptop",
+      "object_bbox_xyxy": [
+        600,
+        218,
+        1024,
+        1024
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "A laptop in front of a monster that says \"Viking River Cruises.\"",
+        "a computer screen with a picture of a cathedral and vrc.com on the bottom",
+        "Laptop next to  a screen saying \"Viking River Cruises\".",
+        "A monitor displays a scenic shot from Viking River Cruises.",
+        "the website vrc.com that is on an image of a city"
+      ],
+      "annotation_note": " Independent pre-inference review: There is no blue booklet. VIKING appears on a large monitor. Laptop is a distinct, visible grounding object; original blue-booklet box is invalid.",
+      "word_bboxes_xyxy": [
+        [
+          122.51,
+          38.02,
+          353.13,
+          148.57
+        ],
+        [
+          446.61,
+          435.25,
+          537.61,
+          497.39
+        ]
+      ],
+      "target_role": "scene_text"
+    },
+    {
+      "image_id": "47c662b3564ca64e",
+      "split": "dev",
+      "question": "What surname is printed above the Romanian book title?",
+      "answers": [
+        "BUZZAT",
+        "BUZZATI"
+      ],
+      "ocr_text": "BUZZAT",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        248.62,
+        166.51,
+        502.31,
+        303.5
+      ],
+      "word_query": "word BUZZAT",
+      "object_query": "book",
+      "object_bbox_xyxy": [
+        6.29,
+        0,
+        622.71,
+        1013.76
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "the word desertul that is in a book",
+        "A book by Dino Buzzati costs 75 ani.",
+        "Book cover showing a building and the words \"Dino Buzzati\" on it.",
+        "A book cover featuring a sandy hill written by Dino Buzzati.",
+        "A book which is by a person called Dino Buzzati."
+      ],
+      "annotation_note": "Teacher visual review: final I is visible, official word label truncates it. Main CER preserves authorlabel; question accepts both forms.",
+      "word_bboxes_xyxy": [
+        [
+          248.62,
+          166.51,
+          502.31,
+          303.5
+        ]
+      ],
+      "target_role": "scene_text"
+    },
+    {
+      "image_id": "64897b2a0f6f89f2",
+      "split": "dev",
+      "question": "What word appears before ESCAPE on the red sign?",
+      "answers": [
+        "EMERGENCY"
+      ],
+      "ocr_text": "EMERGENCY",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        391.56,
+        320.54,
+        617.16,
+        411.52000000000004
+      ],
+      "word_query": "word EMERGENCY",
+      "object_query": "red sign",
+      "object_bbox_xyxy": [
+        30.72,
+        13.62,
+        1013.76,
+        483.51
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "a sign that says ensure you always wear",
+        "A billboard that says: \"ENSURE YOU ALWAYS WEAR YOUR EMERGENCY ESCAPE SET\".",
+        "A red sign is ensuring to wear your emergency escape set.",
+        "A red billboard that advertises that you always wear your emergency escape set.",
+        "Red sign hanging which says \"Ensure you always wear your emergency escape set\"."
+      ],
+      "annotation_note": "",
+      "word_bboxes_xyxy": [
+        [
+          391.56,
+          320.54,
+          617.16,
+          411.52000000000004
+        ]
+      ],
+      "target_role": "scene_text"
+    },
+    {
+      "image_id": "0d7bf8f2708b73ca",
+      "split": "dev",
+      "question": "What name follows Fagiolina on the lower printed label?",
+      "answers": [
+        "Trasimeno"
+      ],
+      "ocr_text": "Trasimeno",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        429.53,
+        757.51,
+        647.87,
+        918.72
+      ],
+      "word_query": "word Trasimeno",
+      "object_query": "printed card with green plants",
+      "object_bbox_xyxy": [
+        55,
+        72,
+        652,
+        648
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "Basket that contains Fagiolina del Trasimeno on a paper",
+        "A note in a basic about Fagiolina del Trasimeno.",
+        "Card that shows a flower and the words \"Fagiolina el Trasimeno\" on it.",
+        "A basket and a piece of white paper reading Fagiolina le Trasimeno",
+        "Fagiolina Trasimeno is printed on the adverts in this photo."
+      ],
+      "annotation_note": " Independent pre-inference review: Do not require knowledge that Trasimeno is a lake. The image contains several occurrences, so localize the lower label. The whole frame is not one food package.",
+      "word_bboxes_xyxy": [
+        [
+          353.81,
+          448.64,
+          541.9200000000001,
+          531.37
+        ],
+        [
+          429.53,
+          757.51,
+          647.87,
+          918.72
+        ]
+      ],
+      "target_role": "scene_text"
+    },
+    {
+      "image_id": "0a8200fed8113631",
+      "split": "test",
+      "question": "What instruction is written on the orange traffic signs?",
+      "answers": [
+        "DETOUR"
+      ],
+      "ocr_text": "DETOUR",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        663.61,
+        374.4,
+        767.76,
+        432.75
+      ],
+      "word_query": "word DETOUR",
+      "object_query": "left orange traffic sign",
+      "object_bbox_xyxy": [
+        201,
+        320,
+        347,
+        505
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "Two detour signs have arrows pointing in the opposite direction.",
+        "the word detour can be found on an orange sign",
+        "Two signs that say Detour with an arrow pointing left and an arrow pointing to the right.",
+        "A small grassy area under a billboard with two detour signs that have arrows pointing to the same area.",
+        "Two redish orange signs that both says Detour on them."
+      ],
+      "annotation_note": " Independent pre-inference review: Two DETOUR instances. Original word box is the right sign; object query is the left sign. Existing left-sign object box misses most of the actual sign.",
+      "word_bboxes_xyxy": [
+        [
+          207.4,
+          389.71,
+          328.74,
+          437.95
+        ],
+        [
+          663.61,
+          374.4,
+          767.76,
+          432.75
+        ]
+      ],
+      "target_role": "scene_text"
+    },
+    {
+      "image_id": "b3d36514d305b380",
+      "split": "test",
+      "question": "What word appears on the lower line of the white sticker below the yellow smiley?",
+      "answers": [
+        "ETHER"
+      ],
+      "ocr_text": "ETHER",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        263.94,
+        736.67,
+        799.7,
+        935.6099999999999
+      ],
+      "word_query": "word ETHER",
+      "object_query": "white sticker",
+      "object_bbox_xyxy": [
+        184.32,
+        573.44,
+        1013.76,
+        962.56
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "a sticker that has the word smile on it",
+        "An old, worn piece of wood has a yellow sticker with a smiley face that says smile 365 above a white sticker that says Utah Ether.",
+        "the word smile that is on a brown surface",
+        "Door that has a yellow sticker saying Smile 365.",
+        "A sticker with  a masked smiley face says smile 365 and another that reads Uta Ether are stuck onto a wood panel."
+      ],
+      "annotation_note": " Independent pre-inference review: ETHER repeats twice. Fix which occurrence is evaluated instead of penalizing a correct other occurrence. Independent reviewer corrected a false premise in question after first OCR execution, without inspecting outputs: upper line UTAH, lower line ETHER; no repeated ETHER.",
+      "word_bboxes_xyxy": [
+        [
+          263.94,
+          736.67,
+          799.7,
+          935.6099999999999
+        ]
+      ],
+      "target_role": "scene_text"
+    },
+    {
+      "image_id": "c28021306256c5ee",
+      "split": "test",
+      "question": "What word follows AND on the black shirt?",
+      "answers": [
+        "AGONY"
+      ],
+      "ocr_text": "AGONY",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        632.64,
+        83.06,
+        824.23,
+        342.27
+      ],
+      "word_query": "word AGONY",
+      "object_query": "black shirt",
+      "object_bbox_xyxy": [
+        20.48,
+        0,
+        1013.76,
+        850.41
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "A black shirt with the slogan \"hurt, pain and agony\" written on it.",
+        "a black pain and agony metric century tshirt",
+        "a tshirt promoting pain & agony by metric century",
+        "Hurt, Pain and Agony reads the logo on this t shirt.",
+        "A shirt has the words hurt, pain, and agony on it."
+      ],
+      "annotation_note": "",
+      "word_bboxes_xyxy": [
+        [
+          632.64,
+          83.06,
+          824.23,
+          342.27
+        ]
+      ],
+      "target_role": "scene_text"
+    },
+    {
+      "image_id": "4ac8c61529ae4e44",
+      "split": "test",
+      "question": "What brand name is written on the bottle beside the glass?",
+      "answers": [
+        "BOLITA"
+      ],
+      "ocr_text": "BOLITA",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        154.9,
+        397.02,
+        227.41000000000003,
+        565.3
+      ],
+      "word_query": "word BOLITA",
+      "object_query": "bottle",
+      "object_bbox_xyxy": [
+        88,
+        378,
+        969,
+        620
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "A glass of dark colored beer from Cigar City Brewing sits next to the empty glass bottle.",
+        "An amber glass bottle of Cigar City Brewing company's Bolita beer next to a short glass of foamy dark beer.",
+        "A half full glass of beer is next to a bottle that says Cigar City Brewing.",
+        "Bottle of beer that says CIGAR CITY on the top next to a cup of beer.",
+        "Bottle of beer from Cigar City next to a cup of beer."
+      ],
+      "annotation_note": " Independent pre-inference review: Bottle is horizontal in lower half. Original box cuts bottle in half and includes most of the glass.",
+      "word_bboxes_xyxy": [
+        [
+          154.9,
+          397.02,
+          227.41000000000003,
+          565.3
+        ]
+      ],
+      "target_role": "scene_text"
+    },
+    {
+      "image_id": "b45fef2565bc76e4",
+      "split": "test",
+      "question": "What letters appear on the line immediately above DAMENTE on the bucket?",
+      "answers": [
+        "EXAGERA"
+      ],
+      "ocr_text": "EXAGERA",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        221.26,
+        509.72,
+        470.65999999999997,
+        587.69
+      ],
+      "word_query": "word EXAGERA",
+      "object_query": "bucket",
+      "object_bbox_xyxy": [
+        43,
+        318,
+        603,
+        735
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "Bucket of beer that says \"Estrella' by some hotdogs.",
+        "Bucket of beer that says \"Estrella Galicia\" on it.",
+        "Bottles of Estrella beer next to a plate of hotdogs.",
+        "Bucket of beer that says \"Estrella Galicia\" next to a plate of hotdogs.",
+        "bucket of estrella galicia beer on ice next to a plate of hot dogs and french fries"
+      ],
+      "annotation_note": " Independent pre-inference review: The slogan is EXAGERA / DAMENTE / BUENA, wrapping EXAGERADAMENTE. It does not say DAMM. The target EXAGERA is a line fragment; question must ask letters, not a standalone word. Tight bucket box excludes upper protruding bottles and hot dogs.",
+      "word_bboxes_xyxy": [
+        [
+          221.26,
+          509.72,
+          470.65999999999997,
+          587.69
+        ]
+      ],
+      "target_role": "scene_text"
+    },
+    {
+      "image_id": "901b349a190211a6",
+      "split": "test",
+      "question": "What word is carved on the front of the table?",
+      "answers": [
+        "REMEMBRANCE"
+      ],
+      "ocr_text": "REMEMBRANCE",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        791.21,
+        554.86,
+        926.86,
+        598.2
+      ],
+      "word_query": "word REMEMBRANCE",
+      "object_query": "table",
+      "object_bbox_xyxy": [
+        358.4,
+        423.46,
+        1013.76,
+        669.34
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "A bridge named after Gene E. Braswell is being dedicated.",
+        "A man stands behind a podium addressing a crowd whilst behind him is a screen telling us this is a bridge dedication ceremony in 2005.",
+        "A man standing at a podium giving a presentation for a bridge dedication ceramony.",
+        "a man speaks at a podium in front of a screen reading Gene E Braswell",
+        "Man stands behind podium with screen behind reading Gene E. Braswell"
+      ],
+      "annotation_note": "",
+      "word_bboxes_xyxy": [
+        [
+          791.21,
+          554.86,
+          926.86,
+          598.2
+        ]
+      ],
+      "target_role": "scene_text"
+    },
+    {
+      "image_id": "0e935dc8bdd3a7ff",
+      "split": "test",
+      "question": "What name is printed on the white placard at the lower right?",
+      "answers": [
+        "STAN"
+      ],
+      "ocr_text": "STAN",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        917.39,
+        523.05,
+        1023.64,
+        606.98
+      ],
+      "word_query": "word STAN",
+      "object_query": "white placard",
+      "object_bbox_xyxy": [
+        849.92,
+        469.2,
+        1024,
+        680
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "A man wearing a shirt that says Posener's on it poses for a victory photo with another man.",
+        "A man wearing a Posener's shirt has his arm around another man.",
+        "Two men wearing medals, one of whom is wearing a Posener's Pankration t-shirt.",
+        "A man poses embracing another man who is wearing a Poseners shirt.",
+        "A man in a Posener's shirt has his arm around another man."
+      ],
+      "annotation_note": "",
+      "word_bboxes_xyxy": [
+        [
+          917.39,
+          523.05,
+          1023.64,
+          606.98
+        ]
+      ],
+      "target_role": "incidental_text"
+    },
+    {
+      "image_id": "18d06cdc3aef9386",
+      "split": "test",
+      "question": "What word appears as a section heading near the bottom of the phone screen?",
+      "answers": [
+        "Sleeping"
+      ],
+      "ocr_text": "Sleeping",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        293.31,
+        429.4,
+        374.71000000000004,
+        482.79999999999995
+      ],
+      "word_query": "word Sleeping",
+      "object_query": "phone",
+      "object_bbox_xyxy": [
+        105,
+        50,
+        792,
+        685
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "White phone with a screen that says August 12th on it.",
+        "A white iPhone with the date of Sunday, August 12, 2012 on the screen.",
+        "A mobile phone using AT&T's netwoek shows an app on its screen that is used to monitor baby feeding times and amounts.",
+        "A phone screen has the headers \"Feeding\" and \"Sleeping\".",
+        "A white phone is open to a Summary screen."
+      ],
+      "annotation_note": " Independent pre-inference review: Baby feeding/sleep tracking interface, not music. Existing phone box unnecessarily includes large background.",
+      "word_bboxes_xyxy": [
+        [
+          293.31,
+          429.4,
+          374.71000000000004,
+          482.79999999999995
+        ]
+      ],
+      "target_role": "scene_text"
+    },
+    {
+      "image_id": "5ce61cf553ba6c5c",
+      "split": "test",
+      "question": "What word precedes Film in the watermark below the measuring jug?",
+      "answers": [
+        "fiction"
+      ],
+      "ocr_text": "fiction",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        122.53,
+        653.47,
+        288.25,
+        695.1
+      ],
+      "word_query": "word fiction",
+      "object_query": "front measuring jug",
+      "object_bbox_xyxy": [
+        218,
+        200,
+        639,
+        645
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "Zion fiction film of three measuring cups with spoons in the cup",
+        "zion fiction film is written on the bottom of some measuring containers, one has a spoon in it.",
+        "a poster for a film that says 'zion fiction film'",
+        "Several science beakers with the caption zion fiction film.",
+        "Measuring cups are positioned over the words zion fiction film."
+      ],
+      "annotation_note": " Independent pre-inference review: Original box includes large reflection and background. Target is the single front jug, with visible extent excluding reflection.",
+      "word_bboxes_xyxy": [
+        [
+          122.53,
+          653.47,
+          288.25,
+          695.1
+        ]
+      ],
+      "target_role": "incidental_text"
+    },
+    {
+      "image_id": "8b885fdb609fda16",
+      "split": "test",
+      "question": "What word appears vertically in the lower-left logo?",
+      "answers": [
+        "PHYSICAL"
+      ],
+      "ocr_text": "PHYSICAL",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        -0.13,
+        528.4,
+        58.089999999999996,
+        675.27
+      ],
+      "word_query": "word PHYSICAL",
+      "object_query": "woman in a white T-shirt",
+      "object_bbox_xyxy": [
+        151,
+        128,
+        382,
+        680
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "A woman struggling to hold a very heavy blue bag.",
+        "Athlete wearing a white shirt that says Just Do it.",
+        "The man on the far left has a just do it Nike shirt on.",
+        "A girl has the number three on her shorts.",
+        "the number 3 that is on a person's shorts"
+      ],
+      "annotation_note": " Independent pre-inference review: PHYSICAL belongs to a lower-left watermark/logo, not a poster. The old poster box actually covered the woman. Preserve clipped official word bbox for OCR and document clipping.",
+      "word_bboxes_xyxy": [
+        [
+          -0.13,
+          528.4,
+          58.089999999999996,
+          675.27
+        ]
+      ],
+      "target_role": "incidental_text"
+    },
+    {
+      "image_id": "3c9b8f96d24dbdf5",
+      "split": "test",
+      "question": "What brand is printed above ESB on the bottle label?",
+      "answers": [
+        "REDHOOK"
+      ],
+      "ocr_text": "REDHOOK",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        224.63,
+        127.24,
+        642.48,
+        218.35
+      ],
+      "word_query": "word REDHOOK",
+      "object_query": "bottle",
+      "object_bbox_xyxy": [
+        168.96,
+        0,
+        768,
+        1024
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "Redhook ESB Original Ale with red and yellow signs",
+        "Someone holds a bottle of Redhook ESB original ale.",
+        "A person is holding a beer bottle that says Redhook ESB.",
+        "a bottle that has the name red hook on it",
+        "Someone holding a bottle of Redhook ESB original ale."
+      ],
+      "annotation_note": "",
+      "word_bboxes_xyxy": [
+        [
+          224.63,
+          127.24,
+          642.48,
+          218.35
+        ]
+      ],
+      "target_role": "scene_text"
+    },
+    {
+      "image_id": "4eb8430da76cd5ea",
+      "split": "test",
+      "question": "What brand is printed on the bottle label?",
+      "answers": [
+        "GUINNESS"
+      ],
+      "ocr_text": "GUINNESS",
+      "ocr_annotation_source": "TextOCR_0.1_val",
+      "word_bbox_xyxy": [
+        183.66,
+        518.36,
+        475.53,
+        601.07
+      ],
+      "word_query": "word GUINNESS",
+      "object_query": "bottle",
+      "object_bbox_xyxy": [
+        103.53,
+        10.24,
+        505.47,
+        1013.76
+      ],
+      "object_annotation_source": "teaching_manual_before_inference",
+      "caption_references": [
+        "Beer bottle that says \"Guinness\" on it and Foreign Extra.",
+        "a bottle of guiness foreign extra stout beer",
+        "A bottle of beer with a yellow label that says Guiness on it.",
+        "the word Guiness is on a beer bottle",
+        "A bottle has the logo Guinness on it."
+      ],
+      "annotation_note": "",
+      "word_bboxes_xyxy": [
+        [
+          183.66,
+          518.36,
+          475.53,
+          601.07
+        ]
+      ],
+      "target_role": "scene_text"
+    }
+  ],
+  "review_notes": [
+    "All reviewed coordinates refer to original downloaded pixels and visible object extent; no model output was used. Record review/freeze time and final SHA256 after applying.",
+    "Official TextCaps captions sometimes contain wrong object labels or inference beyond the image (e.g. album called a band poster). Do not turn every caption statement into ground truth. Caption factuality/hallucination must be reviewed against pixels, with uncertainty allowed.",
+    "BUZZAT official OCR label versus visibly complete BUZZATI is a useful documented annotation issue: retain official CER target unchanged, accept both VQA variants as declared before inference.",
+    "There are negative binding distractors: STAN on lower-right placard, Sleeping in baby app, fiction in watermark, PHYSICAL in logo. Do not attribute a watermark or placard name to a person or scene object without evidence.",
+    "Grounding prompts may contain the requested word because the task is to locate a supplied query. OCR/VQA prompts must never be constructed from target answer or official captions.",
+    "TextOCR word boxes are official word annotations. Physical object boxes are local teaching manual annotations, not official TextOCR/TextCaps object ground truth. Report the two IoU results separately.",
+    "Not all selected images require scene understanding to answer a question beyond reading a word. Keep this as an explicit small-text lab limitation; test relation errors using the left/right sign and foreground/background cases."
+  ],
+  "frozen_utc": "2026-11-27T05:24:08.943154+00:00",
+  "inference_status_at_freeze": "No successful recognition or VLM inference; detector smoke and failed public API attempts only.",
+  "annotation_correction_history": [
+    {
+      "utc": "2026-11-27T05:24:08.943144+00:00",
+      "field": "b3d36514d305b380.question",
+      "reason": "False premise independently corrected from pixels by reviewer without viewing baseline outputs. No model parameters or expected answers changed. Re-execute fixed baseline."
+    }
+  ]
+}

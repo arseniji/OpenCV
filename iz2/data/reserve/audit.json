@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "manifest_sha256": "d3e169386b56f8e2d153e219308e94915ac14bd90eb05cc8fbad65cb3b195b25",
+  "counts": {
+    "reserve_test": 25
+  },
+  "cross_part_pairs": 0,
+  "physical_devices": 1,
+  "unknown_physical_meter_ids": 0,
+  "device_independence_verified": false,
+  "limitations": "A single-device reserve has no train/val split and cannot establish new-device generalization; zero cross-part pairs there is not a large-dataset leakage claim."
+}

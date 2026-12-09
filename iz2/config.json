@@ -1,0 +1,14 @@
+{
+ "protocol":"acom-iz2-meters-v1",
+ "seed":20261127,
+ "tesseract":{"language":"eng","psm":7,"minimum_confidence":30.0},
+ "reserve":{"protocol":"yamaton-microreserve-v1","expected_length":6,"fixed_printed_trailing_zero":true,"split":"reserve_test","physical_devices":1,"test_only":true},
+ "official_counts":{"ufpr_amr":{"train":800,"val":400,"test":800},"copel_amr":{"train":5000,"val":2500,"test":5000}},
+ "duplicate_phash_threshold":4,
+ "grades":{
+   "3":{"controlled_digit_accuracy":0.90,"controlled_reading_accuracy":0.70,"unreadable_f1":0.70},
+   "4":{"controlled_digit_accuracy":0.97,"controlled_reading_accuracy":0.90,"unreadable_f1":0.85},
+   "5":{"controlled_digit_accuracy":0.99,"controlled_reading_accuracy":0.95,"unreadable_f1":0.90,"copel_readable_field_reading_accuracy":0.9698}
+ },
+ "grade_note":"Thresholds refer to a preregistered controlled official subset or full field protocol, not the one-device technical reserve. Research, audit, ablations and honest held-out test are mandatory."
+}

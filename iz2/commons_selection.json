@@ -1,0 +1,188 @@
+{
+  "protocol": "commons-meters-technical-v1",
+  "technical_reserve": true,
+  "expected_length": null,
+  "records": [
+    {
+      "id": "commons_02",
+      "image": "images/commons_02.jpg",
+      "split": "reserve_test",
+      "reading": "0895",
+      "readable": true,
+      "meter_id": null,
+      "source_group": "commons_source_commons_02",
+      "corners": [
+        [
+          334,
+          374
+        ],
+        [
+          605,
+          375
+        ],
+        [
+          605,
+          447
+        ],
+        [
+          334,
+          445
+        ]
+      ],
+      "image_sha256": "5966c4d68cfef3b106852f6b83d94f7f9748c727639c05b5ce924e1d7704d152",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Compteur_Eau_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Compteur_Eau_01.jpg",
+      "license": "Public domain",
+      "license_url": null,
+      "author": "patschw",
+      "annotation_status": "Two model visual reviews; not human gold. Provisional teaching technical smoke.",
+      "protocol_note": "Four black integer rollers. Red fractional rollers and comma are excluded."
+    },
+    {
+      "id": "commons_03",
+      "image": "images/commons_03.jpg",
+      "split": "reserve_test",
+      "reading": "00928",
+      "readable": true,
+      "meter_id": null,
+      "source_group": "commons_source_commons_03",
+      "corners": [
+        [
+          661,
+          265
+        ],
+        [
+          809,
+          233
+        ],
+        [
+          822,
+          292
+        ],
+        [
+          675,
+          324
+        ]
+      ],
+      "image_sha256": "d88d8ab323be084fbcf89bcfda8b8d1bf69e018115dd73bd77625bc383029ba0",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Digital_Water_Meter.jpg/1920px-Digital_Water_Meter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Digital_Water_Meter.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Aliva Sahoo",
+      "annotation_status": "Two model visual reviews; not human gold. Provisional teaching technical smoke.",
+      "protocol_note": "Five black integer rollers. Red fractional rollers and unit are excluded."
+    },
+    {
+      "id": "commons_04",
+      "image": "images/commons_04.jpg",
+      "split": "reserve_test",
+      "reading": "74744",
+      "readable": true,
+      "meter_id": null,
+      "source_group": "commons_source_commons_04",
+      "corners": [
+        [
+          502,
+          556
+        ],
+        [
+          1232,
+          560
+        ],
+        [
+          1233,
+          662
+        ],
+        [
+          502,
+          658
+        ]
+      ],
+      "image_sha256": "f405659033d6420936df684d40fc4bc1b2e9dd0af2bb285efd8c5dcca3202f9f",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Electricity_meter.JPG/1920px-Electricity_meter.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Electricity_meter.JPG",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "Editor abcdef",
+      "annotation_status": "Two model visual reviews; not human gold. Provisional teaching technical smoke.",
+      "protocol_note": "All five black number-window rollers."
+    },
+    {
+      "id": "commons_06",
+      "image": "images/commons_06.jpg",
+      "split": "reserve_test",
+      "reading": "",
+      "readable": false,
+      "meter_id": null,
+      "source_group": "commons_source_commons_06",
+      "corners": [
+        [
+          940,
+          1205
+        ],
+        [
+          1110,
+          1208
+        ],
+        [
+          1109,
+          1247
+        ],
+        [
+          940,
+          1242
+        ]
+      ],
+      "image_sha256": "e453e77c6e65e7fb3f1b487aa55d9217fef29b6f890f5883d767967d8c874e8d",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/HouseholdGasMeter.jpg/1920px-HouseholdGasMeter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_page": "https://commons.wikimedia.org/wiki/File:HouseholdGasMeter.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "author": "Mikilo",
+      "annotation_status": "Two model visual reviews; not human gold. Provisional teaching technical smoke.",
+      "protocol_note": "Real full-scene blur prevents a reliable full reading in the supplied image. A provisional manual unreadable label, not an official benchmark label. Teacher confirmation required before graded use."
+    },
+    {
+      "id": "commons_07",
+      "image": "images/commons_07.jpg",
+      "split": "reserve_test",
+      "reading": "01335",
+      "readable": true,
+      "meter_id": null,
+      "source_group": "commons_source_commons_07",
+      "corners": [
+        [
+          655,
+          476
+        ],
+        [
+          1062,
+          482
+        ],
+        [
+          1063,
+          582
+        ],
+        [
+          653,
+          574
+        ]
+      ],
+      "image_sha256": "11034554d575281084059a5b45b878b812c965a8b7815d52c984bd29d00a2843",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Vattenm%C3%A4tare_skala.jpg/1920px-Vattenm%C3%A4tare_skala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Vattenm%C3%A4tare_skala.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Holger.Ellgaard",
+      "annotation_status": "Two model visual reviews; not human gold. Provisional teaching technical smoke.",
+      "protocol_note": "Five integer rollers. Small analog fractional dials excluded."
+    }
+  ],
+  "note": "Six real full scenes, provisional manually inspected labels, one unreadable. Test-only smoke, no official benchmark or robust F1 claim. Unknown physical meter IDs.",
+  "excluded_discussion_ids": [
+    "commons_08"
+  ],
+  "annotation_status": "Two model visual reviews; not human gold. Provisional teaching technical smoke.",
+  "limitations": "5 images, 4 readable and 1 unreadable. Provisional labels independently reviewed by two visual models, not human annotators. No fitting; no statistical performance or grade-target claims."
+}

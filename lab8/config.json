@@ -1,0 +1,33 @@
+{
+  "protocol": "textocr-textcaps-classroom-v1",
+  "seed": 20261127,
+  "model_id": "google/paligemma2-3b-mix-224",
+  "max_new_tokens": 128,
+  "do_sample": false,
+  "caption_prompt": "caption en",
+  "ocr_prompt": "ocr",
+  "vqa_prefix": "answer en ",
+  "grounding_prefix": "detect ",
+  "near_duplicate_hamming": 4,
+  "detector": {
+    "name": "OpenCV Zoo PP-OCRv3 English detector",
+    "input_side": 736,
+    "binary_threshold": 0.3,
+    "polygon_threshold": 0.5,
+    "unclip_ratio": 2.0
+  },
+  "recognizer": {
+    "name": "Tesseract LSTM English",
+    "psm": 7,
+    "oem": 1
+  },
+  "selection": {
+    "official_source_split": "val",
+    "dev": 8,
+    "test": 12,
+    "no_training": true
+  },
+  "metric_normalization": "Unicode NFKC, casefold, punctuation to spaces, collapse whitespace",
+  "metrics": "VQA accepted-answer EM; oracle crop CER/EM; top1 grounding IoU against listed acceptable boxes; manual factual support review",
+  "detector_sha256": "03f550c6b406fda8bf54bd8327815f6c7e2edd98cea02348c93d879254366587"
+}

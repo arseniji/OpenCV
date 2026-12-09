@@ -1,0 +1,11 @@
+# Real full-image technical reserve, Wikimedia Commons
+
+Six independently sourced meter photos, test-only. Four verified readable strings, one visibly blurred full-scene photograph and one explicitly ambiguous discussion photograph. This is a teaching smoke test of full-image processing, NOT UFPR-AMR/Copel-AMR, not a training split, not evidence of cross-device generalization. The photos were downloaded from official Commons media endpoints; each original author, license, page, URL and local SHA-256 is in annotations.json. No original photo content was modified. Separate red-outline previews are annotation overlays. Derived previews preserve their source license; comply with the stated CC-BY/CC-BY-SA terms. Compteur Eau 01 is public domain, Electricity meter is CC0.
+
+## Reading rule fixed before the baseline
+Read the variable multi-digit integer roller window from left to right and retain leading zeros. Exclude red fractional rollers, analog fractional dials, units and a fixed painted terminal zero. The selected region therefore differs by device; its manual corners are DIAGNOSTIC gold only. A full-image baseline must not read corners, reading or readable from this file. Four strict gold strings are 0895, 00928, 74744, 01335. The final photo has a rolling-edge ambiguity (candidate 000001), explicitly excluded from strict metrics. The blurred gas meter has no invented string.
+
+## Annotation limits
+These annotations were made by visual inspection by two collaborating models in preparing this teaching package. The five strict records received a second visual review; this is NOT two independent human reviews and NOT official source-benchmark annotation. The instructor should approve them before graded use; disputed strings may be excluded by a rule fixed before student predictions. The single unreadable label can exercise evaluator plumbing, but cannot support a reliable F1 claim or the >=0.90 target. No physical meter IDs are supplied; unique source-group IDs prove only source-image separation. All six images are in reserve_test and must never tune thresholds.
+
+commons_01 (broken partial digit window) and commons_05 (analog-dial electricity meter) were inspected and intentionally excluded from this string-reading reserve. The remaining photos retain their original license, not a blanket project license.

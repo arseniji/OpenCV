@@ -1,0 +1,23 @@
+{
+  "manifest_sha256": "d3e169386b56f8e2d153e219308e94915ac14bd90eb05cc8fbad65cb3b195b25",
+  "sources_sha256": {
+    "audit.py": "8a4e430b68bc576e9a29a23c13c731e80a257deabed4108f1331ce72a01723a7",
+    "baseline.py": "775dc6f4b0695d5cee85603ecf40f8a8052f68baf3061a8dbc0c0da0fe696708",
+    "common.py": "e831707393ec635319accc469e2f48eaa9ff0eca113e79066bce292ddb1cab6b",
+    "compare.py": "ca4f8acf89d0f5dd7f056a4069a206ef77383af53ebf96bc3509bcca8a7b8872",
+    "config.json": "c7d65a5a63ff3051b1fc263395d72852475634e1f02ce389e862d5f0b97e9086",
+    "convert_official.py": "d7e9842d7a3826bc7a312507d09f60d804f24353aaf4b5d88d6139fba27a0732",
+    "evaluate.py": "e62a4a8c23cc02367e7d7901e18d3fb041dbf435f1d2c7156088ebfede141ea7",
+    "freeze.py": "416b22ff91d6a62967961d682a6e8a4c4f07f1fd9ea4d4fa0cc750533eb95f81",
+    "metrics.py": "3b75793f3c8a031a0c2eb4c506d6264fd966d0fb42c588812a01197406ecb11d",
+    "prepare_commons.py": "b0a6fa81dc459353d00cc85a1c4f553949b7a05c9d95c95c822ffc952ba77ca1",
+    "prepare_local.py": "b4461b961545e6138ac95ca89ff964b194f315c26132c7f8d976d50af2018253",
+    "prepare_reserve.py": "54822f34eb53630ab2bba342a4dee12c3611902cb2a6187c6e27a82d5d8b1f8b",
+    "requirements.txt": "4bb705e5931a39bbb8cd0d5ef2123d26e73a6eeef0c8808d53315da5eae0c24e",
+    "select_subset.py": "c1ada03f3148fe302b69963871fd0770bd5aaa107634be26db0a4e0604940f0b",
+    "test_metrics.py": "181fef33a042c2dc3b76598dbf5026b3198281241395c2fc4beabb79b293ec45"
+  },
+  "experiment_notes": "# Frozen weak baseline\nTesseract 5.5.0, eng, PSM7, digit whitelist; confidence30. Expected length5 for officialdatasets,6 for yamaton rollingdigits. No tuning using technical reserve. Image-only Canny50/150, Gaussian3x3, horizontal23x5 closing, contour aspect2–12,area2.5%–96%, largest score. CLAHEclip2,tile8x8; NLMh5. Fixed seed20261127. All five variants share configuration and source code. Main ablation A=localized, B=rectified, C=processed,D=enhanced. Raw wholeframe is extra. Predicted corners only; GTcorners diagnostic, never input. Date2026-11-27. Main officialUFPR/Copel data unavailable pending institutional permission; no claim of own metrics on these datasets. Weak technicalreserve fails rather than achieving an invented quality threshold. Students develop their own solution using train/val only; test requires external teacher registration of freezeSHA.\n",
+  "notes_sha256": "4b1adf019da497a21cf5daaa4030352db81a732606efdec385793962ee4a9283",
+  "warning": "Register hash externally with teacher before test. A local receipt alone cannot prove no earlier test inspection."
+}

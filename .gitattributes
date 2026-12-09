@@ -1,3 +1,12 @@
 /iz1/*.py text eol=lf
 /iz1/config.json text eol=lf
 /iz1/requirements.txt text eol=lf
+/lab7/detection/data/labels/**/*.txt text eol=lf
+/lab8/config.json -text
+/lab8/gold.json -text
+/lab8/data/manifest.json -text
+/iz3/*.py -text
+/iz3/config.json -text
+/iz3/class_names.csv -text
+/iz3/requirements.txt -text
+/iz3/runs/final_frozen/** -text

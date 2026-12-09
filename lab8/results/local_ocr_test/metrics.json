@@ -1,0 +1,28 @@
+{
+  "n": 12,
+  "oracle_word_crop_CER": 0.7317073170731707,
+  "oracle_word_crop_exact": 0.16666666666666666,
+  "vqa_exact": 0.16666666666666666,
+  "word_grounding_mean_top1_iou": 0.15324827867909163,
+  "word_grounding_success_05": 0.16666666666666666,
+  "object_grounding_mean_top1_iou": null,
+  "object_grounding_success_05": null,
+  "object_grounding_output_coverage": 0.0,
+  "detected_target_recall_05": 0.75,
+  "detected_target_CER": 0.7926829268292683,
+  "detected_target_exact": 0.16666666666666666,
+  "ocr_edits": 60,
+  "ocr_reference_characters": 82,
+  "model": "PP-OCRv3 detector + Tesseract LSTM eng + frozen rules",
+  "part": "test",
+  "predictions_sha256": "2b7a75925bacf2c35586fb9b19daf6453ddd0e03381c21ba8d063862f9044968",
+  "gold_sha256": "fbee88fcd4aea7ccaf4a7a577f83c2550cb4b8560d3a1bedb34208e283da237e",
+  "human_review": {
+    "available": false,
+    "reviewed_responses": 0,
+    "expected_responses": 36,
+    "review_coverage": 0.0,
+    "unsupported_claim_rate": null
+  },
+  "warning": "OCRcrop metrics use author word boxes. Physical object boxes are teacher annotations. Caption correctness/unsupported claims require human review; no missing judgment is treated as correct."
+}

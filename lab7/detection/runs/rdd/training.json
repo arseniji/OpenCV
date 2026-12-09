@@ -1,0 +1,11 @@
+{
+  "seed": 20261127,
+  "epochs": 6,
+  "imgsz": 320,
+  "batch": 8,
+  "initial_sha256": "ed3689213cac8e3ebf7fffa2650d2c9a25d46c29cc0a28de63b70d9d22f7e0c3",
+  "best_sha256": "bb755f517f7ed1ed87d9db426976b79b613f2dce458d5fcf03848e128a3495de",
+  "source_weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "torch": "2.7.1+cpu",
+  "description": "COCO feature transfer, newly initialized four-class target head; epoch chosen on val only."
+}

@@ -1,0 +1,27 @@
+{
+  "n": 5,
+  "n_readable": 4,
+  "n_unreadable": 1,
+  "digit_accuracy": 0.0,
+  "reading_accuracy": 0.0,
+  "cer": 1.0,
+  "mean_edit_distance": 4.75,
+  "unreadable_f1": 0.3333333333333333,
+  "unreadable_f1_status": "measured",
+  "unreadable_confusion": {
+    "TP": 1,
+    "FP": 4,
+    "FN": 0,
+    "TN": 0
+  },
+  "coverage": 0.0,
+  "selective_reading_accuracy": null,
+  "correct_digits": 0,
+  "reference_digits": 19,
+  "exact_readings": 0,
+  "definition": "Digit accuracy: aligned correctly matched GT characters / all GT characters; inserted characters penalized separately by CER. Reading metrics include readable rejections as errors. Unreadable is the positive class. Selective accuracy denominator includes ALL accepted images.",
+  "scope": "provisional Commons full-scene technical smoke; one unreadable case does not validate F1 target",
+  "variant": "rectified",
+  "manifest_sha256": "9f1aa0d7477a3a7fc9ff05a7c42f351b739a5d35b3ae2cf6ceb95cd3d4d7aa33",
+  "predictions_sha256": "d2b918d232583702c3d6a60ac02e8a2e461683fbc996ad125d894ae42ee86b26"
+}

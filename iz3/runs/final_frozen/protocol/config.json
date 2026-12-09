@@ -1,0 +1,34 @@
+{
+  "dataset": "GTSRB",
+  "dataset_counts": {"official_train": 39209, "official_test": 12630},
+  "class_count": 43,
+  "manifest_sha256": {
+    "train": "3032edfc0f3977c806842948869be6988d189ec163cb21371242041a872a40b4",
+    "val": "ec3147911c1da0067b0d1e142b3bc5184b24a5cae4eea890c0b83ea846fae56a",
+    "test": "6ae367e886a7596ea1af1726f2e92299074afea6c748908e13251a04a64f223b"
+  },
+  "split_seed": 20261113,
+  "val_track_fraction": 0.20,
+  "quarantined_training_tracks": ["00014/00023"],
+  "quarantined_training_images": 30,
+  "image_size": 64,
+  "confidence_threshold": 0.90,
+  "corruptions": {
+    "blur": {"radius": 1.5},
+    "dark": {"factor": 0.55},
+    "overexposed": {"factor": 1.7},
+    "rotation": {"degrees": 15},
+    "perspective": {"relative_inset": 0.14}
+  },
+  "baseline": {
+    "epochs": 5,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "seed": 32167
+  },
+  "grades": {
+    "3": {"clean_accuracy": 0.80, "clean_macro_f1": 0.75, "corrupted_pooled_macro_f1": 0.60},
+    "4": {"clean_accuracy": 0.95, "clean_macro_f1": 0.93, "corrupted_pooled_macro_f1": 0.80},
+    "5": {"clean_accuracy": 0.99, "clean_macro_f1": 0.98, "corrupted_pooled_macro_f1": 0.90}
+  }
+}

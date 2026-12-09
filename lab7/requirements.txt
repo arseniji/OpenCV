@@ -1,0 +1,2 @@
+-r detection/requirements.txt
+-r segmentation/requirements.txt

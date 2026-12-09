@@ -1,0 +1,661 @@
+{
+  "variant": "enhanced",
+  "split": "reserve_test",
+  "manifest_sha256": "97e7f0498376f12f1bf568743eaf043200b4e46caa53f487484f5ea34f813b96",
+  "configuration_sha256": "c7d65a5a63ff3051b1fc263395d72852475634e1f02ce389e862d5f0b97e9086",
+  "baseline_source_sha256": "775dc6f4b0695d5cee85603ecf40f8a8052f68baf3061a8dbc0c0da0fe696708",
+  "tesseract_version": "tesseract v5.5.0.20241111",
+  "predictions": [
+    {
+      "id": "2016-03-26_00_07",
+      "text": "070045",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "0700450",
+      "quad": [
+        [
+          0.0009473264217376709,
+          11.79813003540039
+        ],
+        [
+          486.2813415527344,
+          14.081119537353516
+        ],
+        [
+          485.7220153808594,
+          133.2193603515625
+        ],
+        [
+          0.0,
+          130.93637084960938
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-03-29_00_00",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          0.0,
+          26.0025634765625
+        ],
+        [
+          486.72955322265625,
+          23.777488708496094
+        ],
+        [
+          487.29132080078125,
+          146.806884765625
+        ],
+        [
+          0.0001678466796875,
+          149.03195190429688
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-04-01_00_00",
+      "text": "00",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "00",
+      "quad": [
+        [
+          3.7964046342090895e-15,
+          29.0
+        ],
+        [
+          474.99993896484375,
+          29.0
+        ],
+        [
+          474.99993896484375,
+          152.99998474121094
+        ],
+        [
+          0.0,
+          152.99998474121094
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-04-04_00_00",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          30.00982666015625,
+          17.888423919677734
+        ],
+        [
+          499.0,
+          20.071697235107422
+        ],
+        [
+          498.8643798828125,
+          139.16680908203125
+        ],
+        [
+          29.455902099609375,
+          136.98353576660156
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-04-07_00_00",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          30.005191802978516,
+          17.887863159179688
+        ],
+        [
+          499.0,
+          20.0814208984375
+        ],
+        [
+          498.8636474609375,
+          139.1769561767578
+        ],
+        [
+          29.448665618896484,
+          136.9833984375
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-04-10_00_01",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          29.005586624145508,
+          17.82077407836914
+        ],
+        [
+          499.0,
+          20.039752960205078
+        ],
+        [
+          498.8669128417969,
+          138.20220947265625
+        ],
+        [
+          28.448209762573242,
+          135.9832305908203
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-04-13_00_00",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          27.005386352539062,
+          17.837982177734375
+        ],
+        [
+          502.2822265625,
+          20.038360595703125
+        ],
+        [
+          501.73065185546875,
+          139.18394470214844
+        ],
+        [
+          26.453781127929688,
+          136.9835662841797
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-04-16_00_00",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          29.00555992126465,
+          17.825496673583984
+        ],
+        [
+          503.33935546875,
+          20.062938690185547
+        ],
+        [
+          502.781982421875,
+          138.22067260742188
+        ],
+        [
+          28.448205947875977,
+          135.9832305908203
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-04-19_00_00",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          30.005510330200195,
+          17.826324462890625
+        ],
+        [
+          504.3331604003906,
+          20.053192138671875
+        ],
+        [
+          503.7784118652344,
+          138.21022033691406
+        ],
+        [
+          29.450788497924805,
+          135.9833526611328
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-04-22_00_00",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          28.0,
+          18.0
+        ],
+        [
+          503.0,
+          18.0
+        ],
+        [
+          503.0,
+          137.0
+        ],
+        [
+          28.0,
+          137.0
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-04-25_10_58",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          27.0,
+          18.0
+        ],
+        [
+          502.0,
+          18.0
+        ],
+        [
+          502.0,
+          137.0
+        ],
+        [
+          27.0,
+          137.0
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-04-28_00_00",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          25.0,
+          18.0
+        ],
+        [
+          500.0,
+          18.0
+        ],
+        [
+          500.0,
+          137.0
+        ],
+        [
+          25.0,
+          137.0
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-05-01_09_53",
+      "text": "0006",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "0006",
+      "quad": [
+        [
+          4.041334798819511e-15,
+          27.0
+        ],
+        [
+          479.0,
+          27.0
+        ],
+        [
+          479.0,
+          159.0
+        ],
+        [
+          0.0,
+          159.0
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-05-04_00_00",
+      "text": "20",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "20",
+      "quad": [
+        [
+          4.010718369424531e-15,
+          28.0
+        ],
+        [
+          462.0,
+          28.0
+        ],
+        [
+          462.0,
+          159.0
+        ],
+        [
+          0.0,
+          159.0
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-05-07_00_00",
+      "text": "00010",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "00010",
+      "quad": [
+        [
+          4.6842743103999405e-15,
+          6.0
+        ],
+        [
+          464.0,
+          6.0
+        ],
+        [
+          464.0,
+          159.0
+        ],
+        [
+          0.0,
+          159.0
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-05-10_08_00",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          4.7455067456734275e-15,
+          4.0
+        ],
+        [
+          460.0,
+          4.0
+        ],
+        [
+          460.0,
+          159.0
+        ],
+        [
+          0.0,
+          159.0
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-05-13_00_00",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          4.776122751551934e-15,
+          3.0
+        ],
+        [
+          462.0,
+          3.0
+        ],
+        [
+          462.0,
+          159.0
+        ],
+        [
+          0.0,
+          159.0
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-05-16_09_54",
+      "text": "16",
+      "unreadable": true,
+      "confidence": 42.343323,
+      "raw_ocr": "16",
+      "quad": [
+        [
+          4.6842743103999405e-15,
+          6.0
+        ],
+        [
+          462.0,
+          6.0
+        ],
+        [
+          462.0,
+          159.0
+        ],
+        [
+          0.0,
+          159.0
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-05-19_00_00",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          4.7455067456734275e-15,
+          4.0
+        ],
+        [
+          460.0,
+          4.0
+        ],
+        [
+          460.0,
+          159.0
+        ],
+        [
+          0.0,
+          159.0
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-05-22_00_00",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          4.7455067456734275e-15,
+          4.0
+        ],
+        [
+          459.0,
+          4.0
+        ],
+        [
+          459.0,
+          159.0
+        ],
+        [
+          0.0,
+          159.0
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-05-25_00_00",
+      "text": "70",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "70",
+      "quad": [
+        [
+          4.776122751551934e-15,
+          3.0
+        ],
+        [
+          458.0,
+          3.0
+        ],
+        [
+          458.0,
+          159.0
+        ],
+        [
+          0.0,
+          159.0
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-05-31_18_10",
+      "text": "2",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "2",
+      "quad": [
+        [
+          4.776122751551934e-15,
+          3.0
+        ],
+        [
+          458.0,
+          3.0
+        ],
+        [
+          458.0,
+          159.0
+        ],
+        [
+          0.0,
+          159.0
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-06-03_00_00",
+      "text": "70",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "70",
+      "quad": [
+        [
+          4.776122751551934e-15,
+          3.0
+        ],
+        [
+          457.0,
+          3.0
+        ],
+        [
+          457.0,
+          159.0
+        ],
+        [
+          0.0,
+          159.0
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-06-06_00_00",
+      "text": "17",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "17",
+      "quad": [
+        [
+          4.7455067456734275e-15,
+          4.0
+        ],
+        [
+          457.0,
+          4.0
+        ],
+        [
+          457.0,
+          159.0
+        ],
+        [
+          0.0,
+          159.0
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "2016-06-09_00_00",
+      "text": "20",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "20",
+      "quad": [
+        [
+          4.6230418751264536e-15,
+          8.0
+        ],
+        [
+          466.0,
+          8.0
+        ],
+        [
+          466.0,
+          159.0
+        ],
+        [
+          0.0,
+          159.0
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    }
+  ],
+  "scope": "already-cropped one-device recognition microreserve; no localization accuracy claims"
+}

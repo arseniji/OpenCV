@@ -1,0 +1,9 @@
+# Python3.12+. Keep the GPU-enabled PyTorch already supplied by Colab.
+# Tested OCR environment: OpenCV5.1.0; Tesseract5.5.0 system binary.
+numpy==2.5.4
+Pillow==13.0.0
+scipy==1.18.1
+matplotlib==3.11.2
+opencv-python-headless==5.1.0.95
+transformers==5.24.1
+accelerate==1.16.0

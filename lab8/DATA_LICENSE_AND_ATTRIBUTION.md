@@ -1,0 +1,9 @@
+# Происхождение и атрибуция
+
+Сохранены 20 неизменённых JPG и относящиеся к ним аннотации из официальных TextOCR v0.1 val / TextCaps v0.1 val. Учебный отбор и вопросы не являются официальным benchmark. Официальные страницы называют лицензию данных CC BY 4.0: https://textvqa.org/textocr/dataset/ и https://textvqa.org/textcaps/download/ ; https://creativecommons.org/licenses/by/4.0/ .
+
+Авторы: Amanpreet Singh et al., «TextOCR: Towards Large-Scale End-to-End Reasoning for Arbitrary-Shaped Scene Text», CVPR2021; Oleksii Sidorov et al., «TextCaps: a Dataset for Image Captioning with Reading Comprehension», ECCV2020. Фотографии исходно из Open Images / Flickr. Статья TextOCR указывает CC BY 2.0 для изображений: https://openaccess.thecvf.com/content/CVPR2021/papers/Singh_TextOCR_Towards_Large-Scale_End-to-End_Reasoning_for_Arbitrary-Shaped_Scene_Text_CVPR_2021_paper.pdf ; https://creativecommons.org/licenses/by/2.0/ . Ссылки исходных фотографий и страницы Flickr для каждого изображения сохранены в ATTRIBUTION.csv; неизменённые метаданные Flickr также присутствуют в selection.json и manifest.json. Сохраняйте эту атрибуцию при передаче учебного поднабора. Рамки/кропы на иллюстрациях являются учебными производными; исходные JPG не изменены.
+
+Веса небольшого PP-OCRv3 detector получены из официального OpenCV Zoo; соответствующая директория указывает Apache License2.0: https://github.com/opencv/opencv_zoo/tree/main/models/text_detection_ppocr . Оригинальная лицензия сохранена рядом с моделью в models/LICENSE_PP-OCRv3.txt. Распознаватель Tesseract — Apache2.0, https://github.com/tesseract-ocr/tesseract/blob/main/LICENSE . Его системный бинарник в комплект не включён.
+
+PaliGemma2 используется по условиям Gemma после самостоятельного принятия пользователем: https://ai.google.dev/gemma/terms . Веса не включены. Для учебного Python-кода этого комплекта предоставляется MIT-лицензия (LICENSE_CODE.txt), не распространяющаяся на данные, чужие веса и библиотеки.

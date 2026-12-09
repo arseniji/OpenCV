@@ -1,0 +1,5 @@
+/detection/raw/
+/detection/data/rdd.yaml
+/detection/Ultralytics/
+*.cache
+/segmentation/data/

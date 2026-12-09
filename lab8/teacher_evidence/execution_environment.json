@@ -1,0 +1,15 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "command_prefix": "PYTHONPATH=lk7_work/deps $CODEX_PRIMARY_RUNTIME_PYTHON",
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95",
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu"
+  },
+  "tesseract": "tesseract 5.5.0",
+  "scope": "Actual OCR baseline and metric evaluation. PaliGemma generation not executed; AutoProcessor/PaliGemma class imports separately smoke-tested under transformers5.24.1/accelerate1.16.0."
+}

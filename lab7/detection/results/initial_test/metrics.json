@@ -1,0 +1,49 @@
+{
+  "mAP50": 0.0004065043390154377,
+  "mAP50_95": 0.00015723671780726794,
+  "classes": [
+    {
+      "class": "D00",
+      "n": 15,
+      "AP50": 0.0,
+      "AP50_95": 0.0
+    },
+    {
+      "class": "D10",
+      "n": 2,
+      "AP50": 0.0,
+      "AP50_95": 0.0
+    },
+    {
+      "class": "D20",
+      "n": 10,
+      "AP50": 0.0005743842523062959,
+      "AP50_95": 0.0001348168814326286
+    },
+    {
+      "class": "D40",
+      "n": 32,
+      "AP50": 0.001051633103755455,
+      "AP50_95": 0.0004941299897964432
+    }
+  ],
+  "reconstructed_AP": {
+    "mAP50": 0.0004065043390154377,
+    "mAP50_95": 0.00015723671780726794
+  },
+  "reconstruction_difference": {
+    "mAP50": 0.0,
+    "mAP50_95": 0.0
+  },
+  "part": "test",
+  "images": 64,
+  "boxes": 59,
+  "operating_conf": 0.1,
+  "operating_iou": 0.5,
+  "TP": 0,
+  "FP": 0,
+  "FN": 59,
+  "small_gt": 25,
+  "small_TP": 0,
+  "definition": "Pinned Ultralytics8.3.231 validator outputs (multi_label=True) at conf0.001, NMS IoU0.70, max_det300; matching unique-prediction then unique-target and101-point AP integration. mAP four present classes, IoU0.50:0.05:0.95. Operating errors at conf0.10/IoU0.50."
+}

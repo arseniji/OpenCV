@@ -1,0 +1,6 @@
+﻿variant,n,n_readable,n_unreadable,digit_accuracy,reading_accuracy,cer,mean_edit_distance,unreadable_f1,coverage,selective_reading_accuracy
+raw,5,4,1,0.0,0.0,1.0,4.75,0.3333333333333333,0.0,
+localized,5,4,1,0.0,0.0,1.0,4.75,0.3333333333333333,0.0,
+rectified,5,4,1,0.0,0.0,1.0,4.75,0.3333333333333333,0.0,
+processed,5,4,1,0.0,0.0,1.0,4.75,0.3333333333333333,0.0,
+enhanced,5,4,1,0.0,0.0,1.0,4.75,0.3333333333333333,0.0,

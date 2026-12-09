@@ -1,0 +1,27 @@
+{
+  "n": 25,
+  "n_readable": 25,
+  "n_unreadable": 0,
+  "digit_accuracy": 0.0,
+  "reading_accuracy": 0.0,
+  "cer": 1.0,
+  "mean_edit_distance": 6.0,
+  "unreadable_f1": null,
+  "unreadable_f1_status": "not_assessable_no_positive_unreadable_ground_truth",
+  "unreadable_confusion": {
+    "TP": 0,
+    "FP": 25,
+    "FN": 0,
+    "TN": 0
+  },
+  "coverage": 0.0,
+  "selective_reading_accuracy": null,
+  "correct_digits": 0,
+  "reference_digits": 150,
+  "exact_readings": 0,
+  "definition": "Digit accuracy: aligned correctly matched GT characters / all GT characters; inserted characters penalized separately by CER. Reading metrics include readable rejections as errors. Unreadable is the positive class. Selective accuracy denominator includes ALL accepted images.",
+  "scope": "already-cropped one-device recognition microreserve; no localization accuracy claims",
+  "variant": "enhanced",
+  "manifest_sha256": "97e7f0498376f12f1bf568743eaf043200b4e46caa53f487484f5ea34f813b96",
+  "predictions_sha256": "a811df9fec3444d8cca3d246444c4df27a6ebb8d7147cd4df233fac50a8638ac"
+}

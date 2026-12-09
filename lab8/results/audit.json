@@ -1,0 +1,11 @@
+{
+  "protocol_registration_sha256": "25fbc026354147de1553d780d856ba742ba6acd94f45239234bce68e3ee40d00",
+  "ok": true,
+  "images": 20,
+  "dev": 8,
+  "test": 12,
+  "cross_split_pairs": 96,
+  "manifest_sha256": "7cfa26e80b3d1d9dd2bc05bd10304f87d6b9187a7c1784f041994672296b6c46",
+  "gold_sha256": "fbee88fcd4aea7ccaf4a7a577f83c2550cb4b8560d3a1bedb34208e283da237e",
+  "limitation": "No weight training. Images shared byTextOCR/TextCaps are grouped by original ID. These checks cannot exclude unknown related scenes or pretraining overlap with the upstream VLM."
+}

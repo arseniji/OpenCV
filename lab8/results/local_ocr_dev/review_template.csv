@@ -1,0 +1,61 @@
+﻿image_id,mode,output,correct,review_complete,response_type,notes
+016b57639f13e1dc,caption,"Visible text: SP; c, (ad; SUPERIOR; BE; COFFEE",,,,
+016b57639f13e1dc,vqa,3 Br Ew +,,,,
+016b57639f13e1dc,ocr,"SP
+c, (ad
+SUPERIOR
+BE
+COFFEE
+3 Br Ew +
+&y
+g
+wh",,,,
+0d7bf8f2708b73ca,caption,Visible text: Fagiol ina; lel Trasimeno; Fagiolina; | FaSIMeENnO; Presidio Slay,,,,
+0d7bf8f2708b73ca,vqa,|,,,,
+0d7bf8f2708b73ca,ocr,"Fagiol ina
+lel Trasimeno
+Fagiolina
+| FaSIMeENnO
+Presidio Slay
+Ala",,,,
+1377b5ee4ddd40ee,caption,Visible text: NARGINIG); RIVER CRUISES; VRC.COM.; _ rye ‘%; 4,,,,
+1377b5ee4ddd40ee,vqa,CALL YOUR TRAVEL AGE*',,,,
+1377b5ee4ddd40ee,ocr,"NARGINIG)
+RIVER CRUISES
+VRC.COM.
+_ rye ‘%
+4
+CALL YOUR TRAVEL AGE*'",,,,
+21b828ce3b2974bc,caption,Visible text: PRIDE OF ALOHA,,,,
+21b828ce3b2974bc,vqa,OF,,,,
+21b828ce3b2974bc,ocr,PRIDE OF ALOHA,,,,
+47c662b3564ca64e,caption,Visible text: M4; 75 ani; BY; Buzzai; DINO,,,,
+47c662b3564ca64e,vqa,Buzzai,,,,
+47c662b3564ca64e,ocr,"M4
+75 ani
+BY
+Buzzai
+DINO
+Desertul
+tatarilor",,,,
+64897b2a0f6f89f2,caption,Visible text: ENSURE VOU ALWAYS WEAR YOUR; EMERGENCY ESCAPE SET; emvub; CHeE=; work vate J,,,,
+64897b2a0f6f89f2,vqa,EMERGENCY,,,,
+64897b2a0f6f89f2,ocr,"ENSURE VOU ALWAYS WEAR YOUR
+EMERGENCY ESCAPE SET
+emvub
+CHeE=
+work vate J
+home sot",,,,
+9a3382d727c7add1,caption,Visible text: EE |; ae; Ta; emt,,,,
+9a3382d727c7add1,vqa,emt,,,,
+9a3382d727c7add1,ocr,"EE |
+ae
+Ta
+emt",,,,
+9a56e4d24d9be240,caption,Visible text: ee; KLAVIERKONZERT NR.1; CON CER&@GEBOU W-ORCHESTER .; sAMSTERDAM; 3@R NAR,,,,
+9a56e4d24d9be240,vqa,3@R NAR,,,,
+9a56e4d24d9be240,ocr,"ee
+KLAVIERKONZERT NR.1
+CON CER&@GEBOU W-ORCHESTER .
+sAMSTERDAM
+3@R NAR",,,,

@@ -1,0 +1,111 @@
+﻿image_id,mode,output,correct,review_complete,response_type,notes
+0a8200fed8113631,caption,No readable text was detected.,,,,
+0a8200fed8113631,vqa,,,,,
+0a8200fed8113631,ocr,:,,,,
+0e935dc8bdd3a7ff,caption,Visible text: PeNER’S; PAN hs game; vuY; M),,,,
+0e935dc8bdd3a7ff,vqa,PeNER’S,,,,
+0e935dc8bdd3a7ff,ocr,"PeNER’S
+PAN hs game
+vuY
+—_
+M)",,,,
+18d06cdc3aef9386,caption,Visible text: TAs; a; a; ne; st: 27m,,,,
+18d06cdc3aef9386,vqa,Fre PRR,,,,
+18d06cdc3aef9386,ocr,"—_-
+;
+TAs
+|
+a
+a
+ne
+st: 27m
+‘8/12 6:3tam -
+sy.
+Y
+ps
+——
+|
+|
+n - 7:05am
+ee
+mam @
+Six
+es
+3 30m oo Our
+a
+| SOx
+ne
+:
+_ see
+an;
+WB. ingerttlon
+D
+Sow.
+10:30¢
+lidis Ox
+en
+a
+ne
+a
+ee
+Fre PRR
+-
+. 5
+2 >
+ae
+;
+.
+7",,,,
+3c9b8f96d24dbdf5,caption,Visible text: REDHOOK; ORIGINAL ALE; feja\,,,,
+3c9b8f96d24dbdf5,vqa,REDHOOK,,,,
+3c9b8f96d24dbdf5,ocr,"REDHOOK
+ORIGINAL ALE
+,%
+feja\
+—",,,,
+4ac8c61529ae4e44,caption,Visible text: B-,,,,
+4ac8c61529ae4e44,vqa,,,,,
+4ac8c61529ae4e44,ocr,"B-
+_—
+=",,,,
+4eb8430da76cd5ea,caption,Visible text: FOREIGN; TRA; Ss; ESTO; 759,,,,
+4eb8430da76cd5ea,vqa,GUINNES,,,,
+4eb8430da76cd5ea,ocr,"FOREIGN
+TRA
+Ss
+)
+ESTO
+759
+GUINNES
+FOREIGN
+*
+eee
+GATE '",,,,
+5ce61cf553ba6c5c,caption,No readable text was detected.,,,,
+5ce61cf553ba6c5c,vqa,,,,,
+5ce61cf553ba6c5c,ocr,,,,,
+8b885fdb609fda16,caption,Visible text: WSs.; 3,,,,
+8b885fdb609fda16,vqa,WSs.,,,,
+8b885fdb609fda16,ocr,"WSs.
+3",,,,
+901b349a190211a6,caption,Visible text: Cane. Beswall; ae; qgatere,,,,
+901b349a190211a6,vqa,Cane. Beswall,,,,
+901b349a190211a6,ocr,"Cane. Beswall
+ae
+qgatere",,,,
+b3d36514d305b380,caption,Visible text: 365),,,,
+b3d36514d305b380,vqa,365),,,,
+b3d36514d305b380,ocr,365),,,,
+b45fef2565bc76e4,caption,Visible text: £strella; Estretia Galicia ©; estretiagaticis ©*,,,,
+b45fef2565bc76e4,vqa,Estretia Galicia ©,,,,
+b45fef2565bc76e4,ocr,"£strella
++
+Estretia Galicia ©
+estretiagaticis ©*",,,,
+c28021306256c5ee,caption,Visible text: vaND; EST.; 2004; CENTURY; METRIC,,,,
+c28021306256c5ee,vqa,CENTURY,,,,
+c28021306256c5ee,ocr,"vaND
+EST.
+2004
+CENTURY
+METRIC",,,,

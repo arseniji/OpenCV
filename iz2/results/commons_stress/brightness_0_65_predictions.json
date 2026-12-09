@@ -1,0 +1,141 @@
+{
+  "variant": "enhanced",
+  "split": "reserve_test",
+  "manifest_sha256": "26ad579c83985b56a29f3eba859cc6393d039e03fe683acaf877fd24d2c0a05c",
+  "configuration_sha256": "c7d65a5a63ff3051b1fc263395d72852475634e1f02ce389e862d5f0b97e9086",
+  "baseline_source_sha256": "775dc6f4b0695d5cee85603ecf40f8a8052f68baf3061a8dbc0c0da0fe696708",
+  "tesseract_version": "tesseract v5.5.0.20241111",
+  "predictions": [
+    {
+      "id": "commons_02",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          82.02719116210938,
+          535.6575927734375
+        ],
+        [
+          810.0000610351562,
+          879.0
+        ],
+        [
+          737.4823608398438,
+          931.0
+        ],
+        [
+          9.509490966796875,
+          689.4134521484375
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "commons_03",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1919.0,
+          0.0
+        ],
+        [
+          1919.0,
+          1104.0
+        ],
+        [
+          0.0,
+          1104.0
+        ]
+      ],
+      "localizer": "whole_image_fallback"
+    },
+    {
+      "id": "commons_04",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          409.85443115234375,
+          929.0217895507812
+        ],
+        [
+          1452.88818359375,
+          773.6763305664062
+        ],
+        [
+          1508.689697265625,
+          1148.3441162109375
+        ],
+        [
+          465.65606689453125,
+          1303.6895751953125
+        ]
+      ],
+      "localizer": "image_only_contour_heuristic"
+    },
+    {
+      "id": "commons_06",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1919.0,
+          0.0
+        ],
+        [
+          1919.0,
+          2559.0
+        ],
+        [
+          0.0,
+          2559.0
+        ]
+      ],
+      "localizer": "whole_image_fallback"
+    },
+    {
+      "id": "commons_07",
+      "text": "",
+      "unreadable": true,
+      "confidence": 0.0,
+      "raw_ocr": "",
+      "quad": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1919.0,
+          0.0
+        ],
+        [
+          1919.0,
+          1466.0
+        ],
+        [
+          0.0,
+          1466.0
+        ]
+      ],
+      "localizer": "whole_image_fallback"
+    }
+  ],
+  "scope": "provisional Commons full-scene technical smoke; one unreadable case does not validate F1 target"
+}

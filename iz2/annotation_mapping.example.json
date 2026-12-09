@@ -1,0 +1,17 @@
+{
+ "format_checked_against_authorized_sample": false,
+ "annotation_glob": "**/*.txt",
+ "separator": ":",
+ "image_extension": ".jpg",
+ "reading_key": "__SET_FROM_AUTHORIZED_SAMPLE__",
+ "all_readable": false,
+ "legibility_key": "__SET_FROM_AUTHORIZED_SAMPLE__",
+ "readable_value": "__SET_FROM_AUTHORIZED_SAMPLE__",
+ "unreadable_value": "__SET_FROM_AUTHORIZED_SAMPLE__",
+ "corners_key": "",
+ "bbox_key": "",
+ "meter_id_key": "",
+ "official_split_folders": {"training":"train","validation":"val","testing":"test"},
+ "official_split_lists": {},
+ "encoding":"utf-8-sig"
+}

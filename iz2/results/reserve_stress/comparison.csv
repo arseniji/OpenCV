@@ -1,0 +1,4 @@
+condition,n,n_readable,reading_accuracy,digit_accuracy,cer,coverage,unreadable_f1
+blur_sigma_1_5,25,25,0.0,0.0,1.0,0.0,
+brightness_0_65,25,25,0.0,0.0,1.0,0.0,
+perspective_fixed,25,25,0.0,0.0,1.0,0.0,

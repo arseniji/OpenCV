@@ -1,0 +1,9 @@
+﻿image_id,split,target_role,ocr_truth,ocr_prediction,ocr_edits,ocr_chars,ocr_exact,vqa_truth,vqa_prediction,vqa_exact,word_iou,word_success_05,word_outputs,object_iou,object_success_05,object_outputs,detected_target,detected_target_prediction,detected_target_edits,detected_target_chars,detected_target_exact
+016b57639f13e1dc,dev,scene_text,ESPRESSO,,8,8,0,ESPRESSO,3 BR Ew +,0,0.0,0,0,,,0,0,,8,8,0
+0d7bf8f2708b73ca,dev,scene_text,Trasimeno,,9,9,0,Trasimeno,|,0,0.6790989811916905,1,1,,,0,1,fastmeenno,5,9,0
+1377b5ee4ddd40ee,dev,scene_text,VIKING,,6,6,0,VIKING,CALL YOUR TRAVEL AGE*',0,0.9326484811140745,1,1,,,0,1,viking,0,6,1
+21b828ce3b2974bc,dev,scene_text,ALOHA,ALOHA,0,5,1,ALOHA,OF,0,0.0,0,0,,,0,0,,5,5,0
+47c662b3564ca64e,dev,scene_text,BUZZAT,Buzzatl,1,6,0,BUZZAT / BUZZATI,Buzzait,0,0.515264731160733,1,1,,,0,1,buzzait,1,6,0
+64897b2a0f6f89f2,dev,scene_text,EMERGENCY,,9,9,0,EMERGENCY,EMERGENCY,1,0.0,0,0,,,0,0,,9,9,0
+9a3382d727c7add1,dev,scene_text,STATION,,7,7,0,STATION,emt,0,0.0,0,0,,,0,0,,7,7,0
+9a56e4d24d9be240,dev,scene_text,BERNARD,,7,7,0,BERNARD,3@R NAR,0,0.0,0,0,,,0,1,3 r nar,4,7,0

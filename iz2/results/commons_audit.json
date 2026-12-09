@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "manifest_sha256": "9f1aa0d7477a3a7fc9ff05a7c42f351b739a5d35b3ae2cf6ceb95cd3d4d7aa33",
+  "counts": {
+    "reserve_test": 5
+  },
+  "cross_part_pairs": 0,
+  "physical_devices": 0,
+  "unknown_physical_meter_ids": 5,
+  "device_independence_verified": false,
+  "limitations": "Provenance IDs require independent instructor verification. Hashes do not find all revisits."
+}

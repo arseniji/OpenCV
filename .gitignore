@@ -1,6 +1,38 @@
-/.idea/
-/.iz1-cleanup-backup/
+# Окружения Python и кеши инструментов
 .venv/
 .venv310/
+venv/
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Настройки редакторов и временные файлы ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Локальные настройки и токены
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Рабочие загрузки, инструменты и локальные резервные копии
+/.coursework/
+/.iz1-cleanup-backup/
+
+# ИЗ2: локальные копии закрытых наборов и производные от них.
+# Открытые data/commons и data/reserve остаются доступными для коммита.
+/iz2/data/ufpr/
+/iz2/data/copel/
+/iz2/data/controlled/
+/iz2/ufpr_metadata.csv
+/iz2/copel_metadata.csv
+
+# Правила для данных конкретных работ дополняются их .gitignore.
+# Отчёты, выбранные результаты и веса для сдачи можно коммитить.
